@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="https://icon-marquee.giann.dev/v1/marquee?i=c,cpp,rust,js,py,ts,nodejs,discordjs,mongodb,fastify,html,css,opengl,sdl,bash,linux,voidlinux,raspberrypi,podman,git&width=800" alt="C, C++, Rust, JavaScript, Python, TypeScript, Node.js, discord.js, MongoDB, Fastify, HTML, CSS, OpenGL, SDL, Bash, Linux, Void Linux, Raspberry Pi, Podman, Git" />
+<img src="https://icon-marquee.giann.dev/v1/marquee?i=c,cpp,rust,js,py,ts,nodejs,discordjs,mongodb,fastify,html,css,opengl,sdl,bash,linux,voidlinux,raspberrypi,podman,tmux,tailscale,firefox,mcp,ollama,git&width=800" alt="C, C++, Rust, JavaScript, Python, TypeScript, Node.js, discord.js, MongoDB, Fastify, HTML, CSS, OpenGL, SDL, Bash, Linux, Void Linux, Raspberry Pi, Podman, tmux, Tailscale, Firefox, MCP, Ollama, Git" />
 
 </div>
 
@@ -172,7 +172,7 @@ Uses: Python 3.8+, sys.settrace introspection.
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/lexiglance/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/lexiglance/actions/workflows/ci.yml)
 [![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/lexiglance)
 
-System-wide pop-up dictionary for Linux (X11) and Windows.  
+System-wide pop-up dictionary for Linux (X11), Windows and macOS.  
 Hold a key combination and point at a word in any
 application to see its definitions. Same dict format as [Yomitan](https://yomitan.wiki/).
 
@@ -217,6 +217,11 @@ Uses: Python 3.11+.
 - [abba](https://github.com/MattFor/abba) (C++26) - Arbitrary Binary Behavioural Anticheat. Memory scanning across
   Linux and Windows memory maps, a Windows packet monitor that injects a DLL to hook `send`/`recv` and validate the
   traffic, file integrity hashing and INI-driven configuration.
+- [agent-tools](https://github.com/MattFor/agent-tools) (Python) - Shortcut CLIs for coding agents, built from what
+  agents kept re-writing in 110,000 real tool calls. Plain-text output and exit codes, so any agent or person can use
+  them.
+- [agent-skills](https://github.com/MattFor/agent-skills) - Agent skills for UI verification, releases, dependency
+  updates, disk cleanup, logo design, orchestrating other coding agents and a CLI project tracker.
 - [moodle-mcp](https://github.com/MattFor/moodle-mcp) (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so every change
   can wait for your approval. Standard library only.
@@ -253,6 +258,16 @@ Uses: Python 3.11+.
 
 - Local AI Studio (Rust, ratatui) - Super+R popup for quick questions to local models. Shows timing per reply, has
   approval modes, and the model can look at the screen, read selected text, search files and search the web.
+- shared-compute (Rust) - Mesh daemon and CLI. Coding agents on many machines message each other and run jobs on the
+  machine with the best environment.
+- nspire-desktop, nspire-driver and nspire-mcp (Rust) - TI-Nspire calculator support on Linux: desktop software,
+  drive mounting with CLI and OS updates, and an MCP server for files, documents, screenshots and key presses.
+- tab-mirror (JavaScript) - Keeps the open tabs of two Firefox-based browsers the same in real time, through relays you
+  run on your own machines.
+- bitdeck (Python) - Firmware for two BBC micro:bit V1 boards that work as a desk panel for coding agents.
+- plan and hw (JavaScript) - A student timetable on top of the FK Planer, and a private homework board.
+- risk-miner (Python) - Builds a reviewed case base of public water and sewage investments, then analyses a planned
+  investment against it.
 
 </details>
 
