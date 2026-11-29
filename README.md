@@ -217,11 +217,10 @@ Uses: Python 3.11+.
 - [abba](https://github.com/MattFor/abba) (C++26) - Arbitrary Binary Behavioural Anticheat. Memory scanning across
   Linux and Windows memory maps, a Windows packet monitor that injects a DLL to hook `send`/`recv` and validate the
   traffic, file integrity hashing and INI-driven configuration.
-- [agent-tools](https://github.com/MattFor/agent-tools) (Python) - Shortcut CLIs for coding agents, built from what
-  agents kept re-writing in 110,000 real tool calls. Plain-text output and exit codes, so any agent or person can use
-  them.
-- [agent-skills](https://github.com/MattFor/agent-skills) - Agent skills for UI verification, releases, dependency
-  updates, disk cleanup, logo design, orchestrating other coding agents and a CLI project tracker.
+- [agent-tools](https://github.com/MattFor/agent-tools) (Python) - Shell tools for coding agents: multi-file edits,
+  waits, session search, remote commands, TUI, GUI and web page tests. Plain-text output and exit codes.
+- [agent-skills](https://github.com/MattFor/agent-skills) - Agent skills: UI checks, releases, dependency updates, disk
+  cleanup, logo design, agent orchestration and a CLI project tracker.
 - [moodle-mcp](https://github.com/MattFor/moodle-mcp) (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so every change
   can wait for your approval. Standard library only.
@@ -258,16 +257,15 @@ Uses: Python 3.11+.
 
 - Local AI Studio (Rust, ratatui) - Super+R popup for quick questions to local models. Shows timing per reply, has
   approval modes, and the model can look at the screen, read selected text, search files and search the web.
-- shared-compute (Rust) - Mesh daemon and CLI. Coding agents on many machines message each other and run jobs on the
-  machine with the best environment.
-- nspire-desktop, nspire-driver and nspire-mcp (Rust) - TI-Nspire calculator support on Linux: desktop software,
-  drive mounting with CLI and OS updates, and an MCP server for files, documents, screenshots and key presses.
-- tab-mirror (JavaScript) - Keeps the open tabs of two Firefox-based browsers the same in real time, through relays you
-  run on your own machines.
-- bitdeck (Python) - Firmware for two BBC micro:bit V1 boards that work as a desk panel for coding agents.
-- plan and hw (JavaScript) - A student timetable on top of the FK Planer, and a private homework board.
-- risk-miner (Python) - Builds a reviewed case base of public water and sewage investments, then analyses a planned
-  investment against it.
+- shared-compute (Rust) - Mesh daemon and CLI for agent sessions on several machines. Sessions send messages to each
+  other, and jobs run on the machine with the necessary GPU, OS or disk.
+- nspire-desktop, nspire-driver and nspire-mcp (Rust) - TI-Nspire calculator support for Linux: desktop software, a USB
+  driver with file manager mounts and OS updates, and an MCP server.
+- tab-mirror (JavaScript) - Real-time tab sync between two Firefox-based browsers through self-hosted relays.
+- bitdeck (Python) - Firmware for two BBC micro:bit V1 boards used as a control panel for coding agents.
+- plan and hw (JavaScript) - Student timetable built on FK Planer data, and a homework board.
+- risk-miner (Python) - Case base of public water and sewage investments, built from public sources, for risk analysis
+  of a planned investment.
 
 </details>
 
