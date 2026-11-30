@@ -246,8 +246,9 @@ Uses: Python 3.11+.
   [Flameshot](https://github.com/flameshot-org/flameshot). On X11 the selection overlay spans every monitor again, as
   before Flameshot 14, so one selection can cross monitors.
 - [sidebery](https://github.com/MattFor/sidebery) (TypeScript) - Fork of [Sidebery](https://github.com/mbnuqw/sidebery)
-  with a fold door: other extensions can read and set the folded branches of a window. It also installs updates at
-  once, where Sidebery waits for a browser restart. Made for tab-mirror.
+  with a fold door: other extensions can read and set the folded branches of a window. Pinned tabs can be tree parents
+  and fold like any other branch. It also installs updates at once, where Sidebery waits for a browser restart. Made
+  for tab-mirror.
 - [xfce4-notes-plugin](https://github.com/MattFor/xfce4-notes-plugin) (Vala) - Fork of the
   [Xfce notes plugin](https://gitlab.xfce.org/panel-plugins/xfce4-notes-plugin). It opens any folder of notes as it is,
   with one window per folder, and works well with git and Syncthing. It also reads legacy encodings, scrolls between
