@@ -213,10 +213,6 @@ Uses: Python 3.11+.
 - [abba](https://github.com/MattFor/abba) (C++26) - Arbitrary Binary Behavioural Anticheat: memory scans across Linux
   and Windows memory maps, file integrity hashes and INI-driven configuration. On Windows, a packet monitor injects a
   DLL that hooks `send`/`recv` and validates the traffic.
-- [agent-tools](https://github.com/MattFor/agent-tools) (Python) - Shell tools for coding agents: multi-file edits,
-  waits, session search, remote commands, TUI, GUI and web page tests. Plain-text output and exit codes.
-- [agent-skills](https://github.com/MattFor/agent-skills) - Agent skills: UI checks, releases, dependency updates, disk
-  cleanup, logo design, agent orchestration and a CLI project tracker.
 - [moodle-mcp](https://github.com/MattFor/moodle-mcp) (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so each change
   can wait for approval. Standard library only.
@@ -230,8 +226,6 @@ Uses: Python 3.11+.
   Desktop simulator of a simple accumulator machine: memory, registers, a CPU and the data bus between them.
 - [xfce-tiler](https://github.com/MattFor/xfce-tiler) (Python, X11) - Quadrant, half and directional window tiling for
   XFCE and xfwm4.
-- [mood](https://github.com/MattFor/mood) (Rust, ratatui) - Log 0-10 mood scores with reasons from the terminal, then
-  review them as terminal charts or PNG graphs.
 - [ibus-mozc-system](https://github.com/MattFor/ibus-mozc-system) (Python, Shell, X11) - Scripts and config that make
   Japanese input under IBus and Mozc work on a keyboard without dedicated JP keys.
 - [x11-mic-monitor](https://github.com/MattFor/x11-mic-monitor) (Python, X11, PipeWire) - Plays the microphone back on
@@ -289,6 +283,12 @@ Uses: Python 3.11+.
 - [.bashrc](https://github.com/MattFor/.bashrc) (Shell) - My .bashrc. System, packaging, media and programming
   utilities, each documented with what it needs installed.
 - [gtk-config](https://github.com/MattFor/gtk-config) (CSS) - My GTK 3 and 4 theme for Void.
+- [agent-tools](https://github.com/MattFor/agent-tools) (Python) - Shell tools for coding agents: multi-file edits,
+  waits, session search, remote commands, TUI, GUI and web page tests. Plain-text output and exit codes.
+- [agent-skills](https://github.com/MattFor/agent-skills) - Agent skills: UI checks, releases, dependency updates, disk
+  cleanup, logo design, agent orchestration and a CLI project tracker.
+- [mood](https://github.com/MattFor/mood) (Rust, ratatui) - Log 0-10 mood scores with reasons from the terminal, then
+  review them as terminal charts or PNG graphs.
 - hw (JavaScript, Python) - My one-stop app at hw.mattfor.com: homework, timetable, todo list, mood and the open steps
   of my projects.
 - bitdeck (Python) - Firmware for two BBC micro:bit V1 boards used as a control panel for coding agents.
