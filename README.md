@@ -289,8 +289,8 @@ Uses: Python 3.11+.
 - [mood](https://github.com/MattFor/mood) (Rust, ratatui) - Log 0-10 mood scores with reasons from the terminal, then
   review them as terminal charts or PNG graphs.
 - tab-mirror (JavaScript) - Real-time tab sync between two Firefox-based browsers through self-hosted relays.
-- hw (JavaScript, Python) - My one-stop app at hw.mattfor.com: homework, timetable, todo list, mood and the open steps
-  of my projects.
+- mattfor-app (JavaScript, Python) - My one-stop app at hw.mattfor.com: homework, timetable, todo list, mood and the
+  open steps of my projects.
 - bitdeck (Python) - Firmware for two BBC micro:bit V1 boards used as a control panel for coding agents.
 
 </details>
