@@ -249,8 +249,6 @@ Uses: Python 3.11+.
 <details>
 <summary><b>Forks</b> - Changes to other people's projects</summary>
 
-#### Maintained forks
-
 - [flameshot](https://github.com/MattFor/flameshot) (C++) - Fork of
   [Flameshot](https://github.com/flameshot-org/flameshot). On X11 the selection overlay spans every monitor again, as
   before Flameshot 14, so one selection can cross monitors.
@@ -264,17 +262,6 @@ Uses: Python 3.11+.
 - [libstrangle-dlsym-fix](https://github.com/MattFor/libstrangle-dlsym-fix) (C) - Fork of
   [libstrangle](https://gitlab.com/torkel104/libstrangle), a frame rate limiter for Linux. It fixes the `__libc_dlsym`
   lookup error, so OpenGL games work again on the latest glibc.
-
-#### Upstream pull requests
-
-- [tauri-apps/tao](https://github.com/tauri-apps/tao) (Rust) - Wakes the Linux event loop at its `WaitUntil` deadline
-  instead of at the next unrelated event. Pull request [#1458](https://github.com/tauri-apps/tao/pull/1458) is open.
-- [ibus/ibus](https://github.com/ibus/ibus) (C) - Frees the XIM connections of clients that exit without `XCloseIM`.
-  Before, they stayed until ibus-x11 exited and grew to thousands. Pull request
-  [#2996](https://github.com/ibus/ibus/pull/2996) is open.
-- [primer/react](https://github.com/primer/react) (TypeScript) - Fixes "Maximum update depth exceeded" in `Breadcrumbs`
-  when multi-part crumbs are in the overflow menu. Pull request [#8827](https://github.com/primer/react/pull/8827) is
-  open.
 
 </details>
 
