@@ -43,8 +43,7 @@ A Raspberry Pi hosts all of it, isolated under Podman and bubblewrap.
 <details>
 <summary><b>Relaxy! Discord Bot</b></summary>
 
-A multipurpose Discord bot. It runs as a sharded fleet: one manager process supervises N cluster processes. The backend
-is MongoDB.
+A multipurpose Discord bot. It runs as a sharded fleet: one manager process supervises N cluster processes.
 
 Uses: Node.js v24+, discord.js v14, MongoDB (Mongoose), discord-hybrid-sharding, discord-player (custom fork),
 node-canvas, ffmpeg, tesseract-ocr.
