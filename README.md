@@ -15,16 +15,16 @@
 
 </div>
 
-I write things that people use.  
-My preferred languages are C, C++ and Rust. JavaScript and Python are the ones I use most and know best. I am a
-university student.
+Software that people use.  
+Preferred languages: C, C++ and Rust. Most used and best known: JavaScript and Python. Computer Science university
+student.
 
-I am open to collaboration and contributions.  
-I build and maintain everything below in my free time.
+Open to collaboration and contributions.  
+All projects below are free-time work.
 
 ---
 
-## My Best Projects
+## Main Projects
 
 ### Relaxy! Ecosystem
 
@@ -76,7 +76,7 @@ Uses: Fastify, the native MongoDB driver, JavaScript, esbuild.
 <details>
 <summary><b>Relaxy! Website</b></summary>
 
-The bot's showcase site and the public uptime page. I designed it from scratch to be as fast as possible.
+The bot's showcase site and the public uptime page, built from scratch for speed.
 
 Uses: HTML, CSS, JavaScript.
 
@@ -96,12 +96,12 @@ The scripts and services that keep uptime as high as possible. Written for runit
 Uses: Node.js, Python, POSIX shell scripts, nftables, runit, unbound, AdGuard Home, Podman, bubblewrap.
 
 - Probes 25 services every ten seconds and publishes three JSON feeds: full, public and status
-- Bot failover: a MongoDB lease keeps exactly one bot running, on the Pi when it can, otherwise on my PC or laptop; a
+- Bot failover: a MongoDB lease keeps exactly one bot running, on the Pi when it can, otherwise on a PC or laptop; a
   switch leaves about 30 s without a bot
 - Network monitor: checks every hop from the Ethernet link to Discord every 15 s and names who is at fault for an
   outage; it keeps 90 days of history
-- internet.mattfor.com: a simple view for my family (is the internet up, whose fault is it, what to do) and a full view
-  for me; open at home, behind a WebAuthn passkey anywhere else
+- internet.mattfor.com: a simple view for the household (is the internet up, whose fault is it, what to do) and a full
+  view for the administrator; open at home, behind a WebAuthn passkey anywhere else
 - Home DNS fallback: a supervisor watches AdGuard; if AdGuard stops answering, LAN queries go to unbound within seconds
 - Isolation that keeps a break-in inside one service: a user ID per container, network fences, root-owned copies of
   the scripts that run as root
@@ -115,6 +115,36 @@ Uses: Node.js, Python, POSIX shell scripts, nftables, runit, unbound, AdGuard Ho
 - Error pages generated from the dashboard's own CSS, so a style change needs no new pages written by hand
 
 The source is private now. Keeping it open was too much of a security risk.
+
+</details>
+
+### Shared Compute
+
+[![crates.io](https://img.shields.io/crates/v/shared-compute?style=flat-square&color=dea584&logo=rust&logoColor=white)](https://crates.io/crates/shared-compute)
+[![Release](https://img.shields.io/github/v/release/MattFor/shared-compute?style=flat-square&color=3775A9)](https://github.com/MattFor/shared-compute/releases)
+[![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/shared-compute/blob/master/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/MattFor/shared-compute/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/shared-compute/actions/workflows/ci.yml)
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/shared-compute)
+
+Mesh daemon and CLI for coding agents on several machines. The agents send messages to each other, and each job runs
+on the machine with the GPU, OS, VM, tools or free disk it needs.
+
+Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
+
+<details>
+<summary><b>Details</b></summary>
+
+- ~80,700 lines of Rust in 16 crates, with 760+ tests
+- 36 CLI commands and 23 MCP tools
+- Works with Claude Code, Codex, Copilot, Cursor, Antigravity and Vibe
+- Runs on Linux, macOS, Windows and Android; CI tests the first three, and every release ships binaries for 5 targets
+- Pure Rust with `unsafe` forbidden and no C code, so the Linux releases are static musl binaries
+- No central server: machines link over ssh, a private network or the LAN
+- Signed and encrypted end to end with post-quantum hybrid keys (ML-DSA-87 + Ed448, ML-KEM-1024 + X448)
+- A job on another machine keeps running when the daemon that asked for it restarts or crashes; no output is lost or
+  shown twice
+- Invite codes let a teammate's machines join a group, and their jobs run in bubblewrap or Podman
+- In daily use on four machines: a desktop PC, a laptop, a Raspberry Pi and an Android phone
 
 </details>
 
@@ -136,11 +166,16 @@ and JSR), Python, Rust, Go, PHP, Ruby and C#.
 
 Uses: TypeScript, Python, Rust, Go, PHP, Ruby, C#, GitHub Actions.
 
+<details>
+<summary><b>Details</b></summary>
+
 - 130,000+ total downloads
 - 1,225 dependent repositories on GitHub
 - 619 base emojis, 330,640 valid combinations
 - The compatibility data is 2.9MB (the original was 96MB)
 - Every package runs the same test cases, and one release workflow publishes them all
+
+</details>
 
 ### LogEye
 
@@ -154,11 +189,16 @@ It needs no debugger, and the only change to the target code is a decorator.
 
 Uses: Python 3.8+, sys.settrace introspection.
 
+<details>
+<summary><b>Details</b></summary>
+
 - 11,000+ PyPI downloads
 - ~5,600 lines across 12 modules, with 21 test modules and 10 demos
 - Tested on Python 3.8 to 3.14 on Linux, macOS and Windows
 - Educational mode rewrites the output as plain sentences for teaching
 - Tracks locals, attribute writes, container mutations, arguments and return values
+
+</details>
 
 ### Lexiglance
 
@@ -174,6 +214,9 @@ Hold a key combination and point at a word in any application to see its definit
 
 Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and OPUS-MT.
 
+<details>
+<summary><b>Details</b></summary>
+
 - Japanese, Russian, Ukrainian, Korean and Greek, with deinflection (食べさせられなかった finds 食べる)
 - Reads text through accessibility interfaces, or with OCR in games, images and videos
 - Offline translation of whole sentences into English, so the text never leaves the computer
@@ -182,6 +225,8 @@ Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and 
 - Updates itself, has a health check with one-click fixes, and keeps lookup statistics locally
 - No input injection and no access to other processes, so it is safe to use alongside anti-cheats
 - Listed in the official [AppImageHub](https://appimage.github.io/Lexiglance/) catalogue
+
+</details>
 
 ### Simple Project Tracker
 
@@ -195,6 +240,9 @@ update daemon.
 
 Uses: Python 3.11+.
 
+<details>
+<summary><b>Details</b></summary>
+
 - ~11,600 lines across 46 modules, with 23 test modules
 - 19 commands, with aliases and fused short forms (`t 12 es blocked`)
 - Frecency-based name resolution
@@ -204,11 +252,25 @@ Uses: Python 3.11+.
 - Undoable edits, a TUI, a background daemon, shell completion for bash, zsh and fish, and a `man` page
 - Selected for the [XERJ](https://github.com/xerj-org/xerj) Corpus Hub of reference code solutions for coding agents
 
+</details>
+
 ## Other projects
 
 <details>
 <summary><b>Smaller projects</b> - Tools, libraries and utilities</summary>
 
+- [nspire-desktop](https://github.com/MattFor/nspire-desktop) (Rust, GTK 4) - Open-source desktop software for TI-Nspire
+  calculators on Linux, modelled on TI-Nspire Student Software. It edits Calculator, Notes, Graphs, Geometry, Lists &
+  Spreadsheet, Data & Statistics, Python and Lua pages, and Giac computes the results. It covers about 72% of the menu
+  items of TI-Nspire CX CAS Student Software 6.3.
+- [nspire-driver](https://github.com/MattFor/nspire-driver) (Rust) - Plug-and-play Linux support for TI-Nspire
+  calculators. A calculator mounts as a drive when plugged in. The CLI handles files, screenshots, backups and OS
+  updates, and a bridge lets TI's own software under Wine reach the calculator.
+- [nspire-mcp](https://github.com/MattFor/nspire-mcp) (Rust) - MCP server that lets AI agents use a TI-Nspire
+  calculator: files, documents, Python programs, screenshots and key presses.
+- [gif-studio](https://github.com/MattFor/gif-studio) (Python, Tkinter, ffmpeg) - Desktop workbench for seamless
+  looping GIFs, Discord profile assets, Steam artwork and animated WebP from local videos or links. It exports whole
+  sets at once and shrinks each file until it fits the platform's size limit. Linux, Windows and macOS.
 - [abba](https://github.com/MattFor/abba) (C++26) - Arbitrary Binary Behavioural Anticheat: memory scans across Linux
   and Windows memory maps, file integrity hashes and INI-driven configuration. On Windows, a packet monitor injects a
   DLL that hooks `send`/`recv` and validates the traffic.
@@ -225,6 +287,9 @@ Uses: Python 3.11+.
   Desktop simulator of a simple accumulator machine: memory, registers, a CPU and the data bus between them.
 - [xfce-tiler](https://github.com/MattFor/xfce-tiler) (Python, X11) - Quadrant, half and directional window tiling for
   XFCE and xfwm4.
+- [xfce-taskbar-sync](https://github.com/MattFor/xfce-taskbar-sync) (Shell, C, X11) - Patches the XFCE panel's Window
+  Buttons plugin so a drag-and-drop window order shows on every panel at once, and a window button can move to the
+  taskbar of another monitor. Installs into `~/.local` with no root access.
 - [ibus-mozc-system](https://github.com/MattFor/ibus-mozc-system) (Python, Shell, X11) - Scripts and config that make
   Japanese input under IBus and Mozc work on a keyboard without dedicated JP keys.
 - [x11-mic-monitor](https://github.com/MattFor/x11-mic-monitor) (Python, X11, PipeWire) - Plays the microphone back on
@@ -260,14 +325,12 @@ Uses: Python 3.11+.
 </details>
 
 <details>
-<summary><b>Unreleased</b> - Projects I will probably never release</summary>
+<summary><b>Unreleased</b> - Private projects with no release plan</summary>
 
 - Local AI Studio (Rust, ratatui) - Super+R popup for quick questions to local models, with timing per reply and
   approval modes. The model can look at the screen, read selected text, search files and search the web.
-- shared-compute (Rust) - Mesh daemon and CLI for coding agents on several machines. The agents send messages to each
-  other, and jobs run on the machine with the GPU, OS or disk they need.
-- nspire-desktop, nspire-driver and nspire-mcp (Rust) - TI-Nspire calculator support for Linux: desktop software, a USB
-  driver with file manager mounts and OS updates, and an MCP server.
+- clawd (Python) - Claude Code's mascot as a terminal pet. It acts out the work of coding agents and machines: tool
+  calls, approval prompts, and shared-compute messages and jobs.
 - plan (Python, JavaScript) - Student timetable built on FK Planer data.
 - risk-miner (Python) - Case base of public water and sewage investments, built from public sources, for risk analysis
   of a planned investment.
@@ -275,23 +338,27 @@ Uses: Python 3.11+.
 </details>
 
 <details>
-<summary><b>Personal</b> - Configs, themes and tools for my own setup</summary>
+<summary><b>Personal</b> - Configs, themes and tools for a personal setup</summary>
 
-- [g-mang-hud-mattfor-edition](https://github.com/MattFor/g-mang-hud-mattfor-edition) (TF2 HUD) - My modification of a
+- [g-mang-hud-mattfor-edition](https://github.com/MattFor/g-mang-hud-mattfor-edition) (TF2 HUD) - Modified version of a
   TF2 HUD that is more than 16 years old.
-- [.bashrc](https://github.com/MattFor/.bashrc) (Shell) - My .bashrc. System, packaging, media and programming
-  utilities, each documented with what it needs installed.
-- [gtk-config](https://github.com/MattFor/gtk-config) (CSS) - My GTK 3 and 4 theme for Void.
+- [.bashrc](https://github.com/MattFor/.bashrc) (Shell) - A .bashrc for Void Linux. System, packaging, media and
+  programming utilities, each documented with what it needs installed.
+- [gtk-config](https://github.com/MattFor/gtk-config) (CSS) - GTK 3 and 4 theme for Void Linux.
 - [agent-tools](https://github.com/MattFor/agent-tools) (Python) - Shell tools for coding agents: multi-file edits,
   waits, session search, remote commands, TUI, GUI and web page tests. Plain-text output and exit codes.
 - [agent-skills](https://github.com/MattFor/agent-skills) - Agent skills: UI checks, releases, dependency updates, disk
   cleanup, logo design, agent orchestration and a CLI project tracker.
 - [mood](https://github.com/MattFor/mood) (Rust, ratatui) - Log 0-10 mood scores with reasons from the terminal, then
   review them as terminal charts or PNG graphs.
-- tab-mirror (JavaScript) - Real-time tab sync between two Firefox-based browsers through self-hosted relays.
-- mattfor-app (JavaScript, Python) - My one-stop app at hw.mattfor.com: homework, timetable, todo list, mood and the
-  open steps of my projects.
-- bitdeck (Python) - Firmware for two BBC micro:bit V1 boards used as a control panel for coding agents.
+- [tab-mirror](https://github.com/MattFor/tab-mirror) (JavaScript, Python) - Real-time tab sync between two
+  Firefox-based browsers through self-hosted relays. With the [Sidebery fork](https://github.com/MattFor/sidebery), the
+  tab tree syncs too.
+- mattfor-app (JavaScript, Python) - One-stop personal app at hw.mattfor.com: homework, timetable, todo list, mood and
+  open project steps.
+- [bitdeck](https://github.com/MattFor/microbit) (Python) - Firmware and PC daemon for two BBC micro:bit V1 boards used
+  as a desk panel for coding agents. One button accepts the oldest agent prompt, and the display shows every agent and
+  its tool calls.
 
 </details>
 
@@ -300,10 +367,10 @@ Uses: Python 3.11+.
 
 #### University
 
-- [university-coursework](https://github.com/MattFor/university-coursework) (C, C++, Python, Jupyter) - Everything from
-  my Computer Science degree, organised by semester.
+- [university-coursework](https://github.com/MattFor/university-coursework) (C, C++, Python, Jupyter) - All coursework
+  from a Computer Science degree, organised by semester.
 - [neural-network](https://github.com/MattFor/neural-network) (C++26) - Multithreaded feedforward neural network written
-  from scratch, with a test suite. Also my final project for the algorithms and data structures class.
+  from scratch, with a test suite. Also the final project for the algorithms and data structures class.
 - [visual-sorter-v2](https://github.com/MattFor/visual-sorter-v2) (C++20, OpenGL [GLFW], SDL3 and ImGui) - Twelve
   sorting algorithms drawn one comparison at a time, with performance metrics and graphs.
 - [emergency-department](https://github.com/MattFor/emergency-department) (C++20, POSIX IPC) - Simulation of a hospital
@@ -320,16 +387,16 @@ Uses: Python 3.11+.
   roleplay server. [emoji-mixer](https://github.com/MattFor/emoji-mixer) grew out of its `alchemy` command.
 - [escape-the-backrooms-teammaker](https://github.com/MattFor/escape-the-backrooms-teammaker) (C++, Win32) - Team
   builder used by nightmare runners early in the game's life.
-- [matura-exam-preparation](https://github.com/MattFor/matura-exam-preparation) (Python) - Scripts and notes I used as
+- [matura-exam-preparation](https://github.com/MattFor/matura-exam-preparation) (Python) - Scripts and notes used as
   study material for the Matura CS exam.
 - [asteroids-old](https://github.com/MattFor/asteroids-old) (C++,
   SFML), [c-sorting-visualiser](https://github.com/MattFor/c-sorting-visualiser) (C)
   and [backprop-neural-network-side-project](https://github.com/MattFor/backprop-neural-network-side-project) (Python) -
-  Early projects from when I first learned to program.
+  First projects, written while learning to program.
 
 </details>
 
-Mirrors of my repositories are also on [codeberg.org/MattFor](https://codeberg.org/MattFor).
+Mirrors of these repositories are also on [codeberg.org/MattFor](https://codeberg.org/MattFor).
 
 ## Contact
 
@@ -339,10 +406,10 @@ Mirrors of my repositories are also on [codeberg.org/MattFor](https://codeberg.o
 
 ## Community
 
-I am a community manager at [Fancy Games](https://store.steampowered.com/publisher/fancy) and have overseen
-[Escape The Backrooms](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/) since 2023. Join our
+Community manager at [Fancy Games](https://store.steampowered.com/publisher/fancy), overseeing
+[Escape The Backrooms](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/) since 2023. Join the
 [Discord server](https://discord.gg/fancygames)!  
-I also own and run the Escape the Backrooms Community organisation:
+Owner and maintainer of the Escape the Backrooms Community organisation:
 [GitHub](https://github.com/EscapeTheBackroomsCommunity) | [Codeberg](https://codeberg.org/EscapeTheBackrooms).
 
 <details>
@@ -351,7 +418,7 @@ I also own and run the Escape the Backrooms Community organisation:
 - [autosplitter](https://github.com/EscapeTheBackroomsCommunity/autosplitter) (ASL) - The LiveSplit autosplitter for the
   game, for versions 5.0+. It starts the timer, splits on level transitions and cutscenes, and removes loads. The timer
   pauses in cutscenes, in the main menu and on crashes. Based on [uhara](https://github.com/ru-mii/uhara) by ru-mii.
-- [UE4SS](https://github.com/EscapeTheBackroomsCommunity/UE4SS) (C++) - Our fork
+- [UE4SS](https://github.com/EscapeTheBackroomsCommunity/UE4SS) (C++) - The organisation's fork
   of [RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 - [community-wiki](https://github.com/EscapeTheBackroomsCommunity/community-wiki) - The community wiki: confirmed
   features, suggestion guidelines, templates for level, item and entity suggestions, and a guide to running the game on
