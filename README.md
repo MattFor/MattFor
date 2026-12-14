@@ -118,36 +118,6 @@ The source is private now. Keeping it open was too much of a security risk.
 
 </details>
 
-### Shared Compute
-
-[![crates.io](https://img.shields.io/crates/v/shared-compute?style=flat-square&color=dea584&logo=rust&logoColor=white)](https://crates.io/crates/shared-compute)
-[![Release](https://img.shields.io/github/v/release/MattFor/shared-compute?style=flat-square&color=3775A9)](https://github.com/MattFor/shared-compute/releases)
-[![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/shared-compute/blob/master/LICENSE)
-[![CI](https://img.shields.io/github/actions/workflow/status/MattFor/shared-compute/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/shared-compute/actions/workflows/ci.yml)
-[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/shared-compute)
-
-Mesh daemon and CLI for coding agents on several machines. The agents send messages to each other, and each job runs
-on the machine with the GPU, OS, VM, tools or free disk it needs.
-
-Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
-
-<details>
-<summary><b>Details</b></summary>
-
-- ~80,700 lines of Rust in 16 crates, with 760+ tests
-- 36 CLI commands and 23 MCP tools
-- Works with Claude Code, Codex, Copilot, Cursor, Antigravity and Vibe
-- Runs on Linux, macOS, Windows and Android; CI tests the first three, and every release ships binaries for 5 targets
-- Pure Rust with `unsafe` forbidden and no C code, so the Linux releases are static musl binaries
-- No central server: machines link over ssh, a private network or the LAN
-- Signed and encrypted end to end with post-quantum hybrid keys (ML-DSA-87 + Ed448, ML-KEM-1024 + X448)
-- A job on another machine keeps running when the daemon that asked for it restarts or crashes; no output is lost or
-  shown twice
-- Invite codes let a teammate's machines join a group, and their jobs run in bubblewrap or Podman
-- In daily use on four machines: a desktop PC, a laptop, a Raspberry Pi and an Android phone
-
-</details>
-
 ### Emoji Mixer
 
 [![npm](https://img.shields.io/npm/v/emoji-mixer?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/emoji-mixer)
@@ -251,6 +221,36 @@ Uses: Python 3.11+.
 - `doctor` and `fix` merge projects that are tracked twice
 - Undoable edits, a TUI, a background daemon, shell completion for bash, zsh and fish, and a `man` page
 - Selected for the [XERJ](https://github.com/xerj-org/xerj) Corpus Hub of reference code solutions for coding agents
+
+</details>
+
+### Shared Compute
+
+[![crates.io](https://img.shields.io/crates/v/shared-compute?style=flat-square&color=dea584&logo=rust&logoColor=white)](https://crates.io/crates/shared-compute)
+[![Release](https://img.shields.io/github/v/release/MattFor/shared-compute?style=flat-square&color=3775A9)](https://github.com/MattFor/shared-compute/releases)
+[![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/shared-compute/blob/master/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/MattFor/shared-compute/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/shared-compute/actions/workflows/ci.yml)
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/shared-compute)
+
+Mesh daemon and CLI for coding agents on several machines. The agents send messages to each other, and each job runs
+on the machine with the GPU, OS, VM, tools or free disk it needs.
+
+Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
+
+<details>
+<summary><b>Details</b></summary>
+
+- ~80,700 lines of Rust in 16 crates, with 760+ tests
+- 36 CLI commands and 23 MCP tools
+- Works with Claude Code, Codex, Copilot, Cursor, Antigravity and Vibe
+- Runs on Linux, macOS, Windows and Android; CI tests the first three, and every release ships binaries for 5 targets
+- Pure Rust with `unsafe` forbidden and no C code, so the Linux releases are static musl binaries
+- No central server: machines link over ssh, a private network or the LAN
+- Signed and encrypted end to end with post-quantum hybrid keys (ML-DSA-87 + Ed448, ML-KEM-1024 + X448)
+- A job on another machine keeps running when the daemon that asked for it restarts or crashes; no output is lost or
+  shown twice
+- Invite codes let a teammate's machines join a group, and their jobs run in bubblewrap or Podman
+- In daily use on four machines: a desktop PC, a laptop, a Raspberry Pi and an Android phone
 
 </details>
 
