@@ -15,7 +15,7 @@
 
 </div>
 
-Software that people use.  
+I make things that people use.  
 Preferred languages: C, C++ and Rust. Most used and best known: JavaScript and Python. Computer Science university
 student.
 
@@ -134,10 +134,10 @@ The source is private now. Keeping it open was too much of a security risk.
 Library that turns two emojis into the URL of their Google Emoji Kitchen image. Packages for JavaScript/TypeScript (npm
 and JSR), Python, Rust, Go, PHP, Ruby and C#.
 
-Uses: TypeScript, Python, Rust, Go, PHP, Ruby, C#, GitHub Actions.
-
 <details>
 <summary><b>Details</b></summary>
+
+Uses: TypeScript, Python, Rust, Go, PHP, Ruby, C#, GitHub Actions.
 
 - 130,000+ total downloads
 - 1,225 dependent repositories on GitHub
@@ -157,10 +157,10 @@ Uses: TypeScript, Python, Rust, Go, PHP, Ruby, C#, GitHub Actions.
 Runtime introspection logger for Python. It reports variable assignments, mutations and function calls as they happen.
 It needs no debugger, and the only change to the target code is a decorator.
 
-Uses: Python 3.8+, sys.settrace introspection.
-
 <details>
 <summary><b>Details</b></summary>
+
+Uses: Python 3.8+, sys.settrace introspection.
 
 - 11,000+ PyPI downloads
 - ~5,600 lines across 12 modules, with 21 test modules and 10 demos
@@ -178,16 +178,17 @@ Uses: Python 3.8+, sys.settrace introspection.
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/lexiglance/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/lexiglance/actions/workflows/ci.yml)
 [![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/lexiglance)
 
-System-wide pop-up dictionary for Linux (X11), Windows and macOS.  
+System-wide pop-up dictionary for Linux (X11 and Wayland), Windows and macOS.  
 Hold a key combination and point at a word in any application to see its definitions. It reads dictionaries in the
 [Yomitan](https://yomitan.wiki/) format.
-
-Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and OPUS-MT.
 
 <details>
 <summary><b>Details</b></summary>
 
+Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and OPUS-MT.
+
 - Japanese, Russian, Ukrainian, Korean and Greek, with deinflection (食べさせられなかった finds 食べる)
+- Native Wayland support on Hyprland, GNOME and KDE Plasma
 - Reads text through accessibility interfaces, or with OCR in games, images and videos
 - Offline translation of whole sentences into English, so the text never leaves the computer
 - Dictionaries compiled into memory-mapped indexes
@@ -208,10 +209,10 @@ Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and 
 CLI project tracker with Git repo discovery, search/filtering, bulk editing, configurable output, and a background
 update daemon.
 
-Uses: Python 3.11+.
-
 <details>
 <summary><b>Details</b></summary>
+
+Uses: Python 3.11+.
 
 - ~11,600 lines across 46 modules, with 23 test modules
 - 19 commands, with aliases and fused short forms (`t 12 es blocked`)
@@ -235,10 +236,10 @@ Uses: Python 3.11+.
 Mesh daemon and CLI for coding agents on several machines. The agents send messages to each other, and each job runs
 on the machine with the GPU, OS, VM, tools or free disk it needs.
 
-Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
-
 <details>
 <summary><b>Details</b></summary>
+
+Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
 
 - ~80,700 lines of Rust in 16 crates, with 760+ tests
 - 36 CLI commands and 23 MCP tools
@@ -262,12 +263,12 @@ Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS
 - [nspire-desktop](https://github.com/MattFor/nspire-desktop) (Rust, GTK 4) - Open-source desktop software for TI-Nspire
   calculators on Linux, modelled on TI-Nspire Student Software. It edits Calculator, Notes, Graphs, Geometry, Lists &
   Spreadsheet, Data & Statistics, Python and Lua pages, and Giac computes the results. It covers about 72% of the menu
-  items of TI-Nspire CX CAS Student Software 6.3.
+  items of TI-Nspire CX CAS Student Software 6.3. Ships as a Flatpak, .deb, .rpm, .apk and Arch package.
 - [nspire-driver](https://github.com/MattFor/nspire-driver) (Rust) - Plug-and-play Linux support for TI-Nspire
   calculators. A calculator mounts as a drive when plugged in. The CLI handles files, screenshots, backups and OS
-  updates, and a bridge lets TI's own software under Wine reach the calculator.
+  updates, and a bridge lets TI's own software under Wine reach the calculator. On crates.io.
 - [nspire-mcp](https://github.com/MattFor/nspire-mcp) (Rust) - MCP server that lets AI agents use a TI-Nspire
-  calculator: files, documents, Python programs, screenshots and key presses.
+  calculator: files, documents, Python programs, screenshots and key presses. On crates.io and the MCP Registry.
 - [gif-studio](https://github.com/MattFor/gif-studio) (Python, Tkinter, ffmpeg) - Desktop workbench for seamless
   looping GIFs, Discord profile assets, Steam artwork and animated WebP from local videos or links. It exports whole
   sets at once and shrinks each file until it fits the platform's size limit. Linux, Windows and macOS.
@@ -334,6 +335,31 @@ Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS
 - plan (Python, JavaScript) - Student timetable built on FK Planer data.
 - risk-miner (Python) - Case base of public water and sewage investments, built from public sources, for risk analysis
   of a planned investment.
+- nspire-compute (Rust) - TI-Nspire CX CAS answers for agents and scripts: an MCP server and CLI that run Nspire
+  Desktop's engine here or on the best free shared-compute machine.
+
+</details>
+
+<details>
+<summary><b>Games</b> - Mods, themes and old games made playable again</summary>
+
+- [graviteam-tactics-modkit](https://github.com/MattFor/graviteam-tactics-modkit) (C++) - Mod loader, mod API, an
+  in-game console and test tools for Graviteam Tactics: Tunisia 1943.
+- [graviteam-tactics-direct-control](https://github.com/MattFor/graviteam-tactics-direct-control) (C++) - The first
+  mod made with the modkit: take one tank or one soldier and drive, aim and fire it yourself, while the crew AI still
+  shifts gears and loads.
+- [steam-classic-vgui](https://github.com/MattFor/steam-classic-vgui) (CSS) - Classic VGUI, the green look of old Steam
+  on today's Steam client, as a Millennium theme. Based on OldSteam by MapleAtMorning, with its author's permission.
+- [mobile-game-revival](https://github.com/MattFor/mobile-game-revival) - Old mobile games made playable again on Linux
+  and current Android phones, with a tool for each game:
+  - [samurai-vs-zombies-tools](https://github.com/MattFor/samurai-vs-zombies-tools) (Python) - Launcher and save sync
+    for the community builds of Samurai vs Zombies Defense 1 and 2.
+  - [card-wars-tools](https://github.com/MattFor/card-wars-tools) (Shell) - Launcher for the community port of
+    Adventure Time: Card Wars, and a recipe that builds the port for Android.
+  - [contract-killer-tools](https://github.com/MattFor/contract-killer-tools) (Shell) - Runs the community PC ports of
+    Contract Killer and Contract Killer: Zombies under Wine, offline in a jail.
+  - [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch) (Python) - Patches your own copy of Clumsy
+    Ninja: a touch fix for phones with a camera cutout, 60 or 120 fps, and a save backup.
 
 </details>
 
