@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="https://icon-marquee.giann.dev/v1/marquee?i=c,cpp,rust,js,py,ts,nodejs,discordjs,mongodb,fastify,html,css,opengl,sdl,bash,linux,voidlinux,raspberrypi,podman,tmux,tailscale,firefox,mcp,ollama,git&width=800" alt="C, C++, Rust, JavaScript, Python, TypeScript, Node.js, discord.js, MongoDB, Fastify, HTML, CSS, OpenGL, SDL, Bash, Linux, Void Linux, Raspberry Pi, Podman, tmux, Tailscale, Firefox, MCP, Ollama, Git" />
+<img src="https://icon-marquee.giann.dev/v1/marquee?i=c,cpp,rust,py,js,ts,lua,java,csharp,bash,nodejs,bun,discordjs,mongodb,fastify,websocket,html,css,qtwidgets,cmake,opengl,sdl,micropython,unity,ghidra,steam,android,linux,voidlinux,hyprland,windows,apple,raspberrypi,podman,caddy,tmux,tailscale,firefox,mcp,ollama,githubactions,git&width=800" alt="C, C++, Rust, Python, JavaScript, TypeScript, Lua, Java, C#, Bash, Node.js, Bun, discord.js, MongoDB, Fastify, WebSocket, HTML, CSS, Qt, CMake, OpenGL, SDL, MicroPython, Unity, Ghidra, Steam, Android, Linux, Void Linux, Hyprland, Windows, macOS, Raspberry Pi, Podman, Caddy, tmux, Tailscale, Firefox, MCP, Ollama, GitHub Actions, Git" />
 
 </div>
 
@@ -201,6 +201,7 @@ Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and 
 
 ### Simple Project Tracker
 
+[![PyPI](https://img.shields.io/pypi/v/simple-project-tracker?style=flat-square&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/simple-project-tracker/)
 [![Python](https://img.shields.io/badge/python-3.11%2B-3775A9?style=flat-square&logo=python&logoColor=white)](https://github.com/MattFor/simple-project-tracker)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/simple-project-tracker/blob/master/LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/simple-project-tracker/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/simple-project-tracker/actions/workflows/ci.yml)
