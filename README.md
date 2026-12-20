@@ -256,20 +256,87 @@ Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS
 
 </details>
 
+### TI-Nspire Ecosystem
+
+Open-source software for TI-Nspire calculators on Linux: a driver, a desktop app like TI's Student Software, and MCP
+servers that let AI agents use a calculator. The driver covers every TI-Nspire with a USB link, from the Clickpad to the
+CX II family; hardware tests so far are on a CX II-T CAS.
+
+[![nspire-cli](https://img.shields.io/crates/v/nspire-cli?style=flat-square&color=dea584&logo=rust&logoColor=white&label=nspire-cli)](https://crates.io/crates/nspire-cli)
+[![nspire-mcp](https://img.shields.io/crates/v/nspire-mcp?style=flat-square&color=dea584&logo=rust&logoColor=white&label=nspire-mcp)](https://crates.io/crates/nspire-mcp)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/nspire-mcp)
+[![nspire-desktop](https://img.shields.io/github/v/release/MattFor/nspire-desktop?style=flat-square&color=3775A9&label=nspire-desktop)](https://github.com/MattFor/nspire-desktop/releases)
+[![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/nspire-desktop/blob/master/LICENSE)
+
+<details>
+<summary><b>Nspire Desktop</b></summary>
+
+Desktop software for TI-Nspire calculators, modelled on TI-Nspire Student Software.
+
+Uses: Rust, GTK 4, Giac, MicroPython, Lua 5.1.
+
+- Calculator, Notes, Graphs, Geometry, Lists & Spreadsheet, Data & Statistics and Program Editor pages with TI's menus
+  and dialogs; Giac computes the results and TI's forms show them
+- Python pages in a sandboxed MicroPython, Lua pages and widgets in a confined Lua 5.1
+- Content Explorer for the computer and connected handhelds, screen capture, and OS installation with checks before
+  anything is sent
+- Lossless saving: unedited parts of a document are written back byte for byte
+- Covers about 74% of the menu items of TI-Nspire CX CAS Student Software 6.3
+- Ships as a Flatpak, .deb, .rpm, .apk and Arch package, for x86_64 and aarch64
+
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/nspire-desktop)
+
+</details>
+
+<details>
+<summary><b>Nspire Driver</b></summary>
+
+Plug-and-play Linux support for TI-Nspire calculators.
+
+Uses: Rust, FUSE, nusb, zbus.
+
+- A calculator mounts as a drive in the file manager when plugged in, with a notification
+- One daemon owns the USB link, so the file manager, the CLI and other programs share the calculator
+- The `nspire` CLI: files, document previews, screenshots, key presses, backups, OS installs and updates, JSON output
+- Plain `.py`, `.txt` and `.lua` files become Python, Notes and Lua documents
+- A bridge lets TI's own Windows software, running under Wine, reach the calculator
+- 8 crates on crates.io
+
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/nspire-driver)
+
+</details>
+
+<details>
+<summary><b>Nspire MCP</b></summary>
+
+MCP server that lets AI agents use a TI-Nspire calculator.
+
+Uses: Rust, rmcp, Tokio.
+
+- Files on the calculator: list, download, upload, rename, copy and delete
+- Documents read page by page: Notes, Python, Lua and TI-Basic source, Calculator history, spreadsheet cells, variables
+- Python programs and Notes documents written from plain text
+- Screenshots returned as images, plus key presses and typing on the handheld
+- No OS installs, no recursive deletes, no overwrites without a flag, and never TI's exam-mode exit file
+- On crates.io and the MCP Registry
+
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/nspire-mcp)
+
+</details>
+
+<details>
+<summary><b>nspire-compute</b> (unreleased)</summary>
+
+TI-Nspire CX CAS answers for agents and scripts: an MCP server and CLI that run Nspire Desktop's engine here or on the
+best free shared-compute machine. A connected handheld can also compute the answer and return its screen.
+
+</details>
+
 ## Other projects
 
 <details>
 <summary><b>Smaller projects</b> - Tools, libraries and utilities</summary>
 
-- [nspire-desktop](https://github.com/MattFor/nspire-desktop) (Rust, GTK 4) - Open-source desktop software for TI-Nspire
-  calculators on Linux, modelled on TI-Nspire Student Software. It edits Calculator, Notes, Graphs, Geometry, Lists &
-  Spreadsheet, Data & Statistics, Python and Lua pages, and Giac computes the results. It covers about 72% of the menu
-  items of TI-Nspire CX CAS Student Software 6.3. Ships as a Flatpak, .deb, .rpm, .apk and Arch package.
-- [nspire-driver](https://github.com/MattFor/nspire-driver) (Rust) - Plug-and-play Linux support for TI-Nspire
-  calculators. A calculator mounts as a drive when plugged in. The CLI handles files, screenshots, backups and OS
-  updates, and a bridge lets TI's own software under Wine reach the calculator. On crates.io.
-- [nspire-mcp](https://github.com/MattFor/nspire-mcp) (Rust) - MCP server that lets AI agents use a TI-Nspire
-  calculator: files, documents, Python programs, screenshots and key presses. On crates.io and the MCP Registry.
 - [gif-studio](https://github.com/MattFor/gif-studio) (Python, Tkinter, ffmpeg) - Desktop workbench for seamless
   looping GIFs, Discord profile assets, Steam artwork and animated WebP from local videos or links. It exports whole
   sets at once and shrinks each file until it fits the platform's size limit. Linux, Windows and macOS.
@@ -336,8 +403,6 @@ Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS
 - plan (Python, JavaScript) - Student timetable built on FK Planer data.
 - risk-miner (Python) - Case base of public water and sewage investments, built from public sources, for risk analysis
   of a planned investment.
-- nspire-compute (Rust) - TI-Nspire CX CAS answers for agents and scripts: an MCP server and CLI that run Nspire
-  Desktop's engine here or on the best free shared-compute machine.
 
 </details>
 
