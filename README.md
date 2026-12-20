@@ -78,6 +78,8 @@ Uses: Fastify, the native MongoDB driver, JavaScript, esbuild.
 
 The bot's showcase site and the public uptime page, built from scratch for speed.
 
+<img src="https://raw.githubusercontent.com/MattFor/relaxy-website/master/docs/images/relaxy-xyz-home.png" alt="The relaxy.xyz landing page in its dark theme, with the invite and dashboard buttons and live user and server counts" width="640">
+
 Uses: HTML, CSS, JavaScript.
 
 - 12 pages, ~4,600 lines of JS, ~5,850 lines of CSS
@@ -137,6 +139,8 @@ and JSR), Python, Rust, Go, PHP, Ruby and C#.
 <details>
 <summary><b>Details</b></summary>
 
+<img src="https://raw.githubusercontent.com/MattFor/emoji-mixer/master/docs/images/go-example.png" alt="A Go program asks for the mix of fire and grinning face, gets the Emoji Kitchen URL, downloads it with curl and opens it in Ristretto" width="640">
+
 Uses: TypeScript, Python, Rust, Go, PHP, Ruby, C#, GitHub Actions.
 
 - 130,000+ total downloads
@@ -159,6 +163,8 @@ It needs no debugger, and the only change to the target code is a decorator.
 
 <details>
 <summary><b>Details</b></summary>
+
+<img src="https://raw.githubusercontent.com/MattFor/logeye/master/docs/images/collatz-trace.png" alt="A Collatz function under @log, shown with bat, then its run: each call, assignment, list append and the return value, line by line" width="640">
 
 Uses: Python 3.8+, sys.settrace introspection.
 
@@ -184,6 +190,10 @@ Hold a key combination and point at a word in any application to see its definit
 
 <details>
 <summary><b>Details</b></summary>
+
+<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase-fill.png" width="32%" alt="図書館 highlighted with a fill; the popup shows its reading としょかん (dark theme)">
+<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase-brackets.png" width="32%" alt="夕焼け marked with corner brackets; the popup shows ゆうやけ, evening glow (Nord theme)">
+<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase-wavy.png" width="32%" alt="книгу with a wavy underline; the popup shows книга, accusative singular (paper theme)">
 
 Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and OPUS-MT.
 
@@ -213,6 +223,8 @@ update daemon.
 <details>
 <summary><b>Details</b></summary>
 
+<img src="https://raw.githubusercontent.com/MattFor/simple-project-tracker/master/docs/images/showcase.png" alt="Four views of the tracker on eight sample projects: the browser grouping them by folder with the details of one, t ls with statuses and notes, t check with the project's files and git state, and the todo list" width="640">
+
 Uses: Python 3.11+.
 
 - ~11,600 lines across 46 modules, with 23 test modules
@@ -239,6 +251,8 @@ on the machine with the GPU, OS, VM, tools or free disk it needs.
 
 <details>
 <summary><b>Details</b></summary>
+
+<img src="https://raw.githubusercontent.com/MattFor/shared-compute/master/docs/images/cli-session.png" alt="A terminal session against three scratch nodes on one machine: agent sessions on desktop, laptop and server, a cargo test placed on laptop, and a message that server's session reads" width="640">
 
 Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
 
@@ -273,6 +287,8 @@ CX II family; hardware tests so far are on a CX II-T CAS.
 
 Desktop software for TI-Nspire calculators, modelled on TI-Nspire Student Software.
 
+<img src="https://raw.githubusercontent.com/MattFor/nspire-desktop/master/docs/images/calculator.png" alt="A Calculator page with fractions, a solve, a definite integral, matrices and a limit in 2D, next to the Math Templates palette" width="640">
+
 Uses: Rust, GTK 4, Giac, MicroPython, Lua 5.1.
 
 - Calculator, Notes, Graphs, Geometry, Lists & Spreadsheet, Data & Statistics and Program Editor pages with TI's menus
@@ -293,6 +309,8 @@ Uses: Rust, GTK 4, Giac, MicroPython, Lua 5.1.
 
 Plug-and-play Linux support for TI-Nspire calculators.
 
+<img src="https://raw.githubusercontent.com/MattFor/nspire-driver/master/docs/images/cli-session.png" alt="A terminal running nspire devices, nspire tree and nspire info against a simulated TI-Nspire CX II CAS" width="640">
+
 Uses: Rust, FUSE, nusb, zbus.
 
 - A calculator mounts as a drive in the file manager when plugged in, with a notification
@@ -310,6 +328,8 @@ Uses: Rust, FUSE, nusb, zbus.
 <summary><b>Nspire MCP</b></summary>
 
 MCP server that lets AI agents use a TI-Nspire calculator.
+
+<img src="https://raw.githubusercontent.com/MattFor/nspire-mcp/master/docs/images/python-editor.png" alt="A TI-Nspire CX II-T CAS showing readme_plot.py in its Python editor, a program an agent wrote through nspire-mcp" width="640">
 
 Uses: Rust, rmcp, Tokio.
 
