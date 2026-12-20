@@ -212,6 +212,9 @@ Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and 
 ### Simple Project Tracker
 
 [![PyPI](https://img.shields.io/pypi/v/simple-project-tracker?style=flat-square&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/simple-project-tracker/)
+[![Scoop](https://img.shields.io/scoop/v/simple-project-tracker?bucket=https%3A%2F%2Fgithub.com%2FMattFor%2Fscoop-bucket&style=flat-square&label=scoop&color=3775A9)](https://github.com/MattFor/scoop-bucket)
+[![Homebrew](https://img.shields.io/badge/homebrew-MattFor%2Ftap-3775A9?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/MattFor/homebrew-tap)
+[![Release](https://img.shields.io/github/v/release/MattFor/simple-project-tracker?style=flat-square&color=3775A9&label=release)](https://github.com/MattFor/simple-project-tracker/releases/latest)
 [![Python](https://img.shields.io/badge/python-3.11%2B-3775A9?style=flat-square&logo=python&logoColor=white)](https://github.com/MattFor/simple-project-tracker)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/simple-project-tracker/blob/master/LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/simple-project-tracker/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/simple-project-tracker/actions/workflows/ci.yml)
