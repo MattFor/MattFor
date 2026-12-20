@@ -441,6 +441,44 @@ Uses: Rust, Giac, rmcp, shared-compute.
 </details>
 
 <details>
+<summary><b>Contributions</b> - Pull requests and issues in other projects</summary>
+
+Merged pull requests:
+
+- [tauri-apps/tao#1458](https://github.com/tauri-apps/tao/pull/1458) [![state](https://img.shields.io/github/issues/detail/state/tauri-apps/tao/1458?style=flat-square&label=)](https://github.com/tauri-apps/tao/pull/1458) -
+  Linux: wake the event loop at the `WaitUntil` deadline.
+
+Open pull requests:
+
+- [ibus/ibus#2996](https://github.com/ibus/ibus/pull/2996) [![state](https://img.shields.io/github/issues/detail/state/ibus/ibus/2996?style=flat-square&label=)](https://github.com/ibus/ibus/pull/2996) -
+  IMdkit: free the connections of clients that exit without `XCloseIM`.
+- [primer/react#8827](https://github.com/primer/react/pull/8827) [![state](https://img.shields.io/github/issues/detail/state/primer/react/8827?style=flat-square&label=)](https://github.com/primer/react/pull/8827) -
+  Breadcrumbs: fix "Maximum update depth exceeded" with multi-part crumbs in the overflow menu.
+- [SteamClientHomebrew/ThemeDatabase#25](https://github.com/SteamClientHomebrew/ThemeDatabase/pull/25) [![state](https://img.shields.io/github/issues/detail/state/SteamClientHomebrew/ThemeDatabase/25?style=flat-square&label=)](https://github.com/SteamClientHomebrew/ThemeDatabase/pull/25) -
+  Add the Classic VGUI theme.
+- [microsoft/winget-pkgs#511841](https://github.com/microsoft/winget-pkgs/pull/511841) [![state](https://img.shields.io/github/issues/detail/state/microsoft/winget-pkgs/511841?style=flat-square&label=)](https://github.com/microsoft/winget-pkgs/pull/511841) -
+  New package: Lexiglance 1.6.0.
+- [microsoft/winget-pkgs#511908](https://github.com/microsoft/winget-pkgs/pull/511908) [![state](https://img.shields.io/github/issues/detail/state/microsoft/winget-pkgs/511908?style=flat-square&label=)](https://github.com/microsoft/winget-pkgs/pull/511908) -
+  New package: Simple Project Tracker 1.5.0.
+
+Issues:
+
+- [ibus/ibus#2995](https://github.com/ibus/ibus/issues/2995) [![state](https://img.shields.io/github/issues/detail/state/ibus/ibus/2995?style=flat-square&label=)](https://github.com/ibus/ibus/issues/2995) -
+  ibus-x11 leaks a window and a connection for every XIM client that exits without `XCloseIM()`.
+- [primer/react#8790](https://github.com/primer/react/issues/8790) [![state](https://img.shields.io/github/issues/detail/state/primer/react/8790?style=flat-square&label=)](https://github.com/primer/react/issues/8790) -
+  Breadcrumbs: "Maximum update depth exceeded" with multi-part crumbs, a regression from #8748.
+- [primer/react#8739](https://github.com/primer/react/issues/8739) [![state](https://img.shields.io/github/issues/detail/state/primer/react/8739?style=flat-square&label=)](https://github.com/primer/react/issues/8739) -
+  Breadcrumbs: the overflow calculation never ends for one crumb in a very narrow container.
+- [SteamClientHomebrew/Millennium#1044](https://github.com/SteamClientHomebrew/Millennium/issues/1044) [![state](https://img.shields.io/github/issues/detail/state/SteamClientHomebrew/Millennium/1044?style=flat-square&label=)](https://github.com/SteamClientHomebrew/Millennium/issues/1044) -
+  Load `libmillennium_x64.so` from the bootstrap's own folder, and find OpenSSL under Flatpak Steam.
+- [SteamClientHomebrew/Millennium#1043](https://github.com/SteamClientHomebrew/Millennium/issues/1043) [![state](https://img.shields.io/github/issues/detail/state/SteamClientHomebrew/Millennium/1043?style=flat-square&label=)](https://github.com/SteamClientHomebrew/Millennium/issues/1043) -
+  The class remapper drops a readable class name that Steam's scripts still write.
+- [oven-sh/bun#19719](https://github.com/oven-sh/bun/issues/19719) [![state](https://img.shields.io/github/issues/detail/state/oven-sh/bun/19719?style=flat-square&label=)](https://github.com/oven-sh/bun/issues/19719) -
+  Crash with `@napi-rs/canvas-linux-arm64-gnu`.
+
+</details>
+
+<details>
 <summary><b>Unreleased</b> - Private projects with no release plan</summary>
 
 - clawd (Python) - Claude Code's mascot as a terminal pet. It acts out the work of coding agents and machines: tool
