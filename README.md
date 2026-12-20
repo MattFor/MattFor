@@ -396,6 +396,9 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - [vmlab](https://github.com/MattFor/vmlab) (Bash, Python, QEMU) - Test VMs for Windows, macOS and seven Linux desktops,
   driven from one CLI by people and coding agents. It syncs a project into a guest, runs its tests, takes screenshots
   and stops idle VMs.
+- [clawd](https://github.com/MattFor/clawd) (Python, X11) - Unofficial terminal pet of Claude Code's mascot that acts
+  out local coding agents and shared-compute mesh activity: tool calls, approval prompts, turn finishes and remote jobs.
+  Standard library only.
 - [hprint](https://github.com/MattFor/hprint) (C++23) - Header-only utility for centred terminal headers. Unicode 16
   aware widths (emoji sequences, combining marks, escape codes), UTF-8 borders, any output stream, usable at compile
   time.
@@ -481,8 +484,6 @@ Issues:
 <details>
 <summary><b>Unreleased</b> - Private projects with no release plan</summary>
 
-- clawd (Python) - Claude Code's mascot as a terminal pet. It acts out the work of coding agents and machines: tool
-  calls, approval prompts, and shared-compute messages and jobs.
 - plan (Python, JavaScript) - Student timetable built on FK Planer data.
 - risk-miner (Python) - Case base of public water and sewage investments, built from public sources, for risk analysis
   of a planned investment.
