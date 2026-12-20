@@ -378,7 +378,9 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - [abba](https://github.com/MattFor/abba) (C++26) - Arbitrary Binary Behavioural Anticheat: memory scans across Linux
   and Windows memory maps, file integrity hashes and INI-driven configuration. On Windows, a packet monitor injects a
   DLL that hooks `send`/`recv` and validates the traffic.
-- [moodle-mcp](https://github.com/MattFor/moodle-mcp) (Python) - MCP server that lets AI agents use a Moodle account:
+- [moodle-mcp](https://github.com/MattFor/moodle-mcp)
+  [![PyPI](https://img.shields.io/pypi/v/moodle-mcp-server?style=flat-square&color=3775A9&label=pypi)](https://pypi.org/project/moodle-mcp-server/)
+  (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so each change
   can wait for approval. Standard library only.
 - [agent-top](https://github.com/MattFor/agent-top) (Python, X11) - TUI and Super+Z popup listing live coding agent and
@@ -387,7 +389,9 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - [local-ai-studio](https://github.com/MattFor/local-ai-studio) (Rust, ratatui) - Popup chat for local Ollama models,
   with timing per reply and approval modes. The model can read the screen, the selection and files, and search the web.
   A terminal hub shows the usage and plan limits of the installed coding-agent CLIs.
-- [agent-parity](https://github.com/MattFor/agent-parity) (Python) - Keeps six coding-agent CLIs alike on one or more
+- [agent-parity](https://github.com/MattFor/agent-parity)
+  [![PyPI](https://img.shields.io/pypi/v/agent-parity-cli?style=flat-square&color=3775A9&label=pypi)](https://pypi.org/project/agent-parity-cli/)
+  (Python) - Keeps six coding-agent CLIs alike on one or more
   machines: versions, updates, and MCP servers written into each agent's own config format.
 - [vmlab](https://github.com/MattFor/vmlab) (Bash, Python, QEMU) - Test VMs for Windows, macOS and seven Linux desktops,
   driven from one CLI by people and coding agents. It syncs a project into a guest, runs its tests, takes screenshots
