@@ -384,6 +384,9 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - [agent-top](https://github.com/MattFor/agent-top) (Python, X11) - TUI and Super+Z popup listing live coding agent and
   local model sessions on one or more machines. It shows their subagents, token use and plan limits, and Enter jumps to
   the session's tmux pane or terminal window.
+- [local-ai-studio](https://github.com/MattFor/local-ai-studio) (Rust, ratatui) - Popup chat for local Ollama models,
+  with timing per reply and approval modes. The model can read the screen, the selection and files, and search the web.
+  A terminal hub shows the usage and plan limits of the installed coding-agent CLIs.
 - [agent-parity](https://github.com/MattFor/agent-parity) (Python) - Keeps six coding-agent CLIs alike on one or more
   machines: versions, updates, and MCP servers written into each agent's own config format.
 - [vmlab](https://github.com/MattFor/vmlab) (Bash, Python, QEMU) - Test VMs for Windows, macOS and seven Linux desktops,
@@ -436,8 +439,6 @@ Uses: Rust, Giac, rmcp, shared-compute.
 <details>
 <summary><b>Unreleased</b> - Private projects with no release plan</summary>
 
-- Local AI Studio (Rust, ratatui) - Super+R popup for quick questions to local models, with timing per reply and
-  approval modes. The model can look at the screen, read selected text, search files and search the web.
 - clawd (Python) - Claude Code's mascot as a terminal pet. It acts out the work of coding agents and machines: tool
   calls, approval prompts, and shared-compute messages and jobs.
 - plan (Python, JavaScript) - Student timetable built on FK Planer data.
