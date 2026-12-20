@@ -280,6 +280,7 @@ CX II family; hardware tests so far are on a CX II-T CAS.
 [![nspire-mcp](https://img.shields.io/crates/v/nspire-mcp?style=flat-square&color=dea584&logo=rust&logoColor=white&label=nspire-mcp)](https://crates.io/crates/nspire-mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/nspire-mcp)
 [![nspire-desktop](https://img.shields.io/github/v/release/MattFor/nspire-desktop?style=flat-square&color=3775A9&label=nspire-desktop)](https://github.com/MattFor/nspire-desktop/releases)
+[![nspire-compute](https://img.shields.io/github/v/release/MattFor/nspire-compute?style=flat-square&color=3775A9&label=nspire-compute)](https://github.com/MattFor/nspire-compute/releases)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/nspire-desktop/blob/master/LICENSE)
 
 <details>
@@ -345,10 +346,21 @@ Uses: Rust, rmcp, Tokio.
 </details>
 
 <details>
-<summary><b>nspire-compute</b> (unreleased)</summary>
+<summary><b>Nspire Compute</b></summary>
 
 TI-Nspire CX CAS answers for agents and scripts: an MCP server and CLI that run Nspire Desktop's engine here or on the
-best free shared-compute machine. A connected handheld can also compute the answer and return its screen.
+best free shared-compute machine.
+
+<img src="https://raw.githubusercontent.com/MattFor/nspire-compute/master/docs/images/eval.png" alt="Terminal output of nspire-compute eval solving, factoring, differentiating and formatting expressions in TI-Nspire forms" width="640">
+
+Uses: Rust, Giac, rmcp, shared-compute.
+
+- Exact algebra, calculus, equation solving, matrices, statistics and finance, in the handheld's own answer forms
+- One MCP tool, `calculate`, with angle mode, calculation mode, display digits and a time limit on every call
+- Each expression passes as one argument, never through a shell or as Giac code
+- Static Linux binaries for x86_64 and aarch64
+
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/nspire-compute)
 
 </details>
 
@@ -369,6 +381,11 @@ best free shared-compute machine. A connected handheld can also compute the answ
 - [agent-top](https://github.com/MattFor/agent-top) (Python, X11) - TUI and Super+Z popup listing live coding agent and
   local model sessions on one or more machines. It shows their subagents, token use and plan limits, and Enter jumps to
   the session's tmux pane or terminal window.
+- [agent-parity](https://github.com/MattFor/agent-parity) (Python) - Keeps six coding-agent CLIs alike on one or more
+  machines: versions, updates, and MCP servers written into each agent's own config format.
+- [vmlab](https://github.com/MattFor/vmlab) (Bash, Python, QEMU) - Test VMs for Windows, macOS and seven Linux desktops,
+  driven from one CLI by people and coding agents. It syncs a project into a guest, runs its tests, takes screenshots
+  and stops idle VMs.
 - [hprint](https://github.com/MattFor/hprint) (C++23) - Header-only utility for centred terminal headers. Unicode 16
   aware widths (emoji sequences, combining marks, escape codes), UTF-8 borders, any output stream, usable at compile
   time.
