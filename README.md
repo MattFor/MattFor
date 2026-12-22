@@ -78,7 +78,7 @@ Uses: Fastify, the native MongoDB driver, JavaScript, esbuild.
 
 The bot's showcase site and the public uptime page, built from scratch for speed.
 
-<img src="https://raw.githubusercontent.com/MattFor/relaxy-website/master/docs/images/relaxy-xyz-home.png" alt="The relaxy.xyz landing page in its dark theme, with the invite and dashboard buttons and live user and server counts" width="640">
+<img src="https://raw.githubusercontent.com/MattFor/relaxy-website/master/docs/images/showcase.png" alt="Four views of relaxy.xyz: the landing page with live user and server counts, the features, the command list with the help of one command open, and the status page with sample data" width="800">
 
 Uses: HTML, CSS, JavaScript.
 
@@ -139,7 +139,7 @@ and JSR), Python, Rust, Go, PHP, Ruby and C#.
 <details>
 <summary><b>Details</b></summary>
 
-<img src="https://raw.githubusercontent.com/MattFor/emoji-mixer/master/docs/images/go-example.png" alt="A Go program asks for the mix of fire and grinning face, gets the Emoji Kitchen URL, downloads it with curl and opens it in Ristretto" width="640">
+<img src="https://raw.githubusercontent.com/MattFor/emoji-mixer/master/docs/images/showcase.png" alt="A JavaScript and a Python program print Emoji Kitchen URLs, next to twelve mixes, such as an octopus with sunglasses and a crying slice of bread" width="800">
 
 Uses: TypeScript, Python, Rust, Go, PHP, Ruby, C#, GitHub Actions.
 
@@ -164,7 +164,7 @@ It needs no debugger, and the only change to the target code is a decorator.
 <details>
 <summary><b>Details</b></summary>
 
-<img src="https://raw.githubusercontent.com/MattFor/logeye/master/docs/images/collatz-trace.png" alt="A Collatz function under @log, shown with bat, then its run: each call, assignment, list append and the return value, line by line" width="640">
+<img src="https://raw.githubusercontent.com/MattFor/logeye/master/docs/images/showcase.png" alt="Four Python scripts with @log and what LogEye prints when they run: an average, a recursive factorial, a shortest path, and changes to an object and a dict" width="800">
 
 Uses: Python 3.8+, sys.settrace introspection.
 
@@ -226,7 +226,7 @@ update daemon.
 <details>
 <summary><b>Details</b></summary>
 
-<img src="https://raw.githubusercontent.com/MattFor/simple-project-tracker/master/docs/images/showcase.png" alt="Four views of the tracker on eight sample projects: the browser grouping them by folder with the details of one, t ls with statuses and notes, t check with the project's files and git state, and the todo list" width="640">
+<img src="https://raw.githubusercontent.com/MattFor/simple-project-tracker/master/docs/images/showcase.png" alt="Four views of the tracker on eight sample projects: the browser grouping them by folder with the details of one, t ls with statuses and notes, t check with the project's files and git state, and the todo list" width="800">
 
 Uses: Python 3.11+.
 
