@@ -226,7 +226,7 @@ update daemon.
 <details>
 <summary><b>Details</b></summary>
 
-<img src="https://raw.githubusercontent.com/MattFor/simple-project-tracker/master/docs/images/showcase.png" alt="Four views of the tracker on eight sample projects: the browser grouping them by folder with the details of one, t ls with statuses and notes, t check with the project's files and git state, and the todo list" width="800">
+<img src="https://raw.githubusercontent.com/MattFor/simple-project-tracker/master/docs/images/showcase.png" alt="Four views of the tracker on eight sample projects: the browser grouped by folder, t ls with coloured statuses and notes, t check with the size, language and git state of one project, and the todo list with the totals" width="800">
 
 Uses: Python 3.11+.
 
@@ -255,7 +255,7 @@ on the machine with the GPU, OS, VM, tools or free disk it needs.
 <details>
 <summary><b>Details</b></summary>
 
-<img src="https://raw.githubusercontent.com/MattFor/shared-compute/master/docs/images/cli-session.png" alt="A terminal session against three scratch nodes on one machine: agent sessions on desktop, laptop and server, a cargo test placed on laptop, and a message that server's session reads" width="640">
+<img src="https://raw.githubusercontent.com/MattFor/shared-compute/master/docs/images/cli-session.png" alt="shared-compute on three scratch nodes: the agent sessions on desktop, laptop and server with where a cargo job fits, the tests run on laptop, a message that the session on server reads, and a file stashed on server and brought back" width="800">
 
 Uses: Rust, Tokio, Noise, RustCrypto (ML-KEM, ML-DSA, Ed448, X448), SPAKE2, mDNS, MCP.
 
