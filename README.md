@@ -492,10 +492,10 @@ Issues:
 <summary><b>Games</b> - Mods, themes and old games made playable again</summary>
 
 - [graviteam-tactics-modkit](https://github.com/MattFor/graviteam-tactics-modkit) (C++) - Mod loader, mod API, an
-  in-game console and test tools for Graviteam Tactics: Tunisia 1943.
+  in-game console and test tools for Graviteam Tactics: Tunisia 1943 and Mius-Front.
 - [graviteam-tactics-direct-control](https://github.com/MattFor/graviteam-tactics-direct-control) (C++) - The first
-  mod made with the modkit: take one tank or one soldier and drive, aim and fire it yourself, while the crew AI still
-  shifts gears and loads.
+  mod made with the modkit: take any vehicle, gun or soldier and drive, aim and fire it yourself, while the crew AI
+  still shifts gears and loads.
 - [steam-classic-vgui](https://github.com/MattFor/steam-classic-vgui) (CSS) - Classic VGUI, the green look of old Steam
   on today's Steam client, as a Millennium theme. Based on OldSteam by MapleAtMorning, with its author's permission.
 - [mobile-game-revival](https://github.com/MattFor/mobile-game-revival) - Old mobile games made playable again on Linux
