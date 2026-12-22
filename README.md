@@ -508,6 +508,12 @@ Issues:
     Contract Killer and Contract Killer: Zombies under Wine, offline in a jail.
   - [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch) (Python) - Patches your own copy of Clumsy
     Ninja: a touch fix for phones with a camera cutout, 60 or 120 fps, and a save backup.
+  - [carmageddon-tools](https://github.com/MattFor/carmageddon-tools) (Shell, C) - Builds Carmageddon and its Splat Pack
+    from your own PC copy as one app for 64-bit Android phones.
+  - [run-sackboy-run-tools](https://github.com/MattFor/run-sackboy-run-tools) (Shell, C++, Java) - Rebuilds Run Sackboy!
+    Run! from your own copy as one app for 64-bit Android phones.
+  - [android-game-ports](https://github.com/MattFor/android-game-ports) (Python, Shell, Java) - Rebuilds Pixel Mall, Sky
+    Gamblers: Rise of Glory and Zombie Farm 2 from your own copy for phones that take only 64-bit apps.
 
 </details>
 
