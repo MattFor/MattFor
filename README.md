@@ -191,9 +191,7 @@ Hold a key combination and point at a word in any application to see its definit
 <details>
 <summary><b>Details</b></summary>
 
-<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase-fill.png" width="32%" alt="図書館 highlighted with a fill; the popup shows its reading としょかん (dark theme)">
-<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase-brackets.png" width="32%" alt="夕焼け marked with corner brackets; the popup shows ゆうやけ, evening glow (Nord theme)">
-<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase-wavy.png" width="32%" alt="книгу with a wavy underline; the popup shows книга, accusative singular (paper theme)">
+<img src="https://raw.githubusercontent.com/MattFor/lexiglance/master/docs/images/showcase.gif" alt="Lexiglance popups with readings and definitions over a Japanese text, a Russian PDF, a Korean note and a picture, where the sentence is also translated" width="800">
 
 Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and OPUS-MT.
 
