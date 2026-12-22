@@ -512,8 +512,9 @@ Issues:
     from your own PC copy as one app for 64-bit Android phones.
   - [run-sackboy-run-tools](https://github.com/MattFor/run-sackboy-run-tools) (Shell, C++, Java) - Rebuilds Run Sackboy!
     Run! from your own copy as one app for 64-bit Android phones.
-  - [android-game-ports](https://github.com/MattFor/android-game-ports) (Python, Shell, Java) - Rebuilds Pixel Mall, Sky
-    Gamblers: Rise of Glory and Zombie Farm 2 from your own copy for phones that take only 64-bit apps.
+  - [android-game-ports](https://github.com/MattFor/android-game-ports) (Python, Shell, Java) - Rebuilds the mobile
+    Carmageddon, Pixel Mall, Sky Gamblers: Rise of Glory and Zombie Farm 2 from your own copy for phones that take only
+    64-bit apps.
 
 </details>
 
