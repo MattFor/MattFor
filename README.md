@@ -381,6 +381,16 @@ Uses: Rust, Giac, rmcp, shared-compute.
   (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so each change
   can wait for approval. Standard library only.
+- [vita-driver](https://github.com/MattFor/vita-driver)
+  [![crates.io](https://img.shields.io/crates/v/vita-driver-cli?style=flat-square&color=dea584&label=crates.io)](https://crates.io/crates/vita-driver-cli)
+  (Rust, FUSE) - Drive, command line and daemon for a modded PlayStation Vita, over USB or Wi-Fi. On Linux the console
+  shows up as a drive in the file manager. Files, input, screenshots and the drive ran with a real console, over Wi-Fi.
+  Packages, the start of applications and USB ran only with a simulated one.
+- [vita-mcp](https://github.com/MattFor/vita-mcp)
+  [![crates.io](https://img.shields.io/crates/v/vita-mcp?style=flat-square&color=dea584&label=crates.io)](https://crates.io/crates/vita-mcp)
+  [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-vita--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/vita-mcp)
+  (Rust) - MCP server that lets AI agents use a PlayStation Vita through vita-driver: deploy homebrew, screenshots,
+  input, logs, crash dumps and files. Nine of its 14 tools ran with a real console, the others with a simulated one.
 - [agent-top](https://github.com/MattFor/agent-top) (Python, X11) - TUI and Super+Z popup listing live coding agent and
   local model sessions on one or more machines. It shows their subagents, token use and plan limits, and Enter jumps to
   the session's tmux pane or terminal window.
