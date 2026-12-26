@@ -498,6 +498,8 @@ Issues:
   still shifts gears and loads. With real sights, a commander's view, a status panel and first person for soldiers.
 - [graviteam-tactics-minimap](https://github.com/MattFor/graviteam-tactics-minimap) (C++) - Shows the battle on a small
   map in a corner of the screen: the ground, your units and the enemies they see.
+- [graviteam-tactics-multiplayer](https://github.com/MattFor/graviteam-tactics-multiplayer) (C++) - Lets 2 to 8 players
+  fight a battle over the internet, with a server list in the main menu.
 - [graviteam-tactics-cheat-menu](https://github.com/MattFor/graviteam-tactics-cheat-menu) (C++) - Endless ammunition, no
   damage, instant loading and repairs, for one unit or the whole side.
 - [steam-classic-vgui](https://github.com/MattFor/steam-classic-vgui) (CSS) - Classic VGUI, the green look of old Steam
