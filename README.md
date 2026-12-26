@@ -495,22 +495,26 @@ Issues:
   in-game console and test tools for Graviteam Tactics: Tunisia 1943 and Mius-Front.
 - [graviteam-tactics-direct-control](https://github.com/MattFor/graviteam-tactics-direct-control) (C++) - The first
   mod made with the modkit: take any vehicle, gun or soldier and drive, aim and fire it yourself, while the crew AI
-  still shifts gears and loads.
+  still shifts gears and loads. With real sights, a commander's view, a status panel and first person for soldiers.
+- [graviteam-tactics-minimap](https://github.com/MattFor/graviteam-tactics-minimap) (C++) - Shows the battle on a small
+  map in a corner of the screen: the ground, your units and the enemies they see.
+- [graviteam-tactics-cheat-menu](https://github.com/MattFor/graviteam-tactics-cheat-menu) (C++) - Endless ammunition, no
+  damage, instant loading and repairs, for one unit or the whole side.
 - [steam-classic-vgui](https://github.com/MattFor/steam-classic-vgui) (CSS) - Classic VGUI, the green look of old Steam
   on today's Steam client, as a Millennium theme. Based on OldSteam by MapleAtMorning, with its author's permission.
 - [mobile-game-revival](https://github.com/MattFor/mobile-game-revival) - Old mobile games made playable again on Linux
   and current Android phones, with a tool for each game:
-  - [samurai-vs-zombies-tools](https://github.com/MattFor/samurai-vs-zombies-tools) (Python) - Launcher and save sync
+  - [samurai-vs-zombies](https://github.com/MattFor/samurai-vs-zombies) (Python) - Launcher and save sync
     for the community builds of Samurai vs Zombies Defense 1 and 2.
-  - [card-wars-tools](https://github.com/MattFor/card-wars-tools) (Shell) - Launcher for the community port of
+  - [card-wars](https://github.com/MattFor/card-wars) (Shell) - Launcher for the community port of
     Adventure Time: Card Wars, and a recipe that builds the port for Android.
-  - [contract-killer-tools](https://github.com/MattFor/contract-killer-tools) (Shell) - Runs the community PC ports of
+  - [contract-killer](https://github.com/MattFor/contract-killer) (Shell) - Runs the community PC ports of
     Contract Killer and Contract Killer: Zombies under Wine, offline in a jail.
-  - [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch) (Python) - Patches your own copy of Clumsy
+  - [clumsy-ninja](https://github.com/MattFor/clumsy-ninja) (Python) - Patches your own copy of Clumsy
     Ninja: a touch fix for phones with a camera cutout, 60 or 120 fps, and a save backup.
-  - [carmageddon-tools](https://github.com/MattFor/carmageddon-tools) (Shell, C) - Builds Carmageddon and its Splat Pack
+  - [carmageddon](https://github.com/MattFor/carmageddon) (Shell, C) - Builds Carmageddon and its Splat Pack
     from your own PC copy as one app for 64-bit Android phones.
-  - [run-sackboy-run-tools](https://github.com/MattFor/run-sackboy-run-tools) (Shell, C++, Java) - Rebuilds Run Sackboy!
+  - [run-sackboy-run](https://github.com/MattFor/run-sackboy-run) (Shell, C++, Java) - Rebuilds Run Sackboy!
     Run! from your own copy as one app for 64-bit Android phones.
   - [android-game-ports](https://github.com/MattFor/android-game-ports) (Python, Shell, Java) - Rebuilds the mobile
     Carmageddon, Pixel Mall, Sky Gamblers: Rise of Glory and Zombie Farm 2 from your own copy for phones that take only
