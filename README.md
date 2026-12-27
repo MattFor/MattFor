@@ -411,16 +411,32 @@ Uses: Rust, Giac, rmcp, shared-compute.
   (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so each change
   can wait for approval. Standard library only.
+- [vita-desktop](https://github.com/MattFor/vita-desktop)
+  [![vita.mattfor.com](https://img.shields.io/badge/vita.mattfor.com-0e75b6?style=flat-square)](https://vita.mattfor.com)
+  [![Release](https://img.shields.io/github/v/release/MattFor/vita-desktop?style=flat-square&color=3775A9&label=release)](https://github.com/MattFor/vita-desktop/releases/latest)
+  (Rust, egui/eframe, wgpu) - Desktop app for a modded PlayStation Vita on Linux, Windows and macOS. Visual file
+  explorer and VPK package installs work over Wi-Fi or USB; screen, sound, controls and FPS mode run over USB. Tested
+  on Linux with one real console (PCH-1000, firmware 3.65); Windows 11 and macOS 15 ran only with a simulated one.
+- [vita-setup](https://github.com/MattFor/vita-setup)
+  [![vita.mattfor.com](https://img.shields.io/badge/vita.mattfor.com-0e75b6?style=flat-square)](https://vita.mattfor.com/set-up/)
+  [![Release](https://img.shields.io/github/v/release/MattFor/vita-setup?style=flat-square&color=3775A9&label=release)](https://github.com/MattFor/vita-setup/releases/latest)
+  (C, VitaSDK) - PlayStation Vita homebrew app that installs VitaCompanion 1.13 and, by choice, vitastream 2.5 onto
+  `ur0:tai`. Verifies files with SHA-256, keeps a dated `config.txt` backup, recovers from power cuts and offers a full
+  undo. Tested on one real console (PCH-1000, firmware 3.65) and in Vita3K.
 - [vita-driver](https://github.com/MattFor/vita-driver)
+  [![vita.mattfor.com](https://img.shields.io/badge/vita.mattfor.com-0e75b6?style=flat-square)](https://vita.mattfor.com)
   [![crates.io](https://img.shields.io/crates/v/vita-driver-cli?style=flat-square&color=dea584&label=crates.io)](https://crates.io/crates/vita-driver-cli)
   (Rust, FUSE) - Drive, command line and daemon for a modded PlayStation Vita, over USB or Wi-Fi. On Linux the console
-  shows up as a drive in the file manager. Files, input, screenshots and the drive ran with a real console, over Wi-Fi.
-  Packages, the start of applications and USB ran only with a simulated one.
+  shows up as a drive in the file manager. Tested on Linux with one real console over USB (connection, commands,
+  silent-port handling) and Wi-Fi (files, input, screenshots and the drive). CLI package installs, CLI app launches,
+  macOS 15 and Windows 11 ran only with a simulated one.
 - [vita-mcp](https://github.com/MattFor/vita-mcp)
+  [![vita.mattfor.com](https://img.shields.io/badge/vita.mattfor.com-0e75b6?style=flat-square)](https://vita.mattfor.com)
   [![crates.io](https://img.shields.io/crates/v/vita-mcp?style=flat-square&color=dea584&label=crates.io)](https://crates.io/crates/vita-mcp)
   [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-vita--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/vita-mcp)
   (Rust) - MCP server that lets AI agents use a PlayStation Vita through vita-driver: deploy homebrew, screenshots,
-  input, logs, crash dumps and files. Nine of its 14 tools ran with a real console, the others with a simulated one.
+  input, logs, crash dumps and files. Nine of its 14 tools ran with a real console over Wi-Fi on Linux. The other
+  five, USB, macOS and Windows ran only with a simulated one.
 - [agent-top](https://github.com/MattFor/agent-top) (Python, X11) - TUI and Super+Z popup listing live coding agent and
   local model sessions on one or more machines. It shows their subagents, token use and plan limits, and Enter jumps to
   the session's tmux pane or terminal window.
