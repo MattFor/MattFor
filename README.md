@@ -272,6 +272,7 @@ Uses: Python 3.11+.
 ### Shared Compute
 
 [![crates.io](https://img.shields.io/crates/v/shared-compute?style=flat-square&color=dea584&logo=rust&logoColor=white)](https://crates.io/crates/shared-compute)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-shared--compute-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/shared-compute)
 [![Release](https://img.shields.io/github/v/release/MattFor/shared-compute?style=flat-square&color=3775A9)](https://github.com/MattFor/shared-compute/releases)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/shared-compute/blob/master/LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/shared-compute/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/shared-compute/actions/workflows/ci.yml)
@@ -312,6 +313,7 @@ CX II family; hardware tests so far are on a CX II-T CAS.
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/nspire-mcp)
 [![nspire-desktop](https://img.shields.io/github/v/release/MattFor/nspire-desktop?style=flat-square&color=3775A9&label=nspire-desktop)](https://github.com/MattFor/nspire-desktop/releases)
 [![nspire-compute](https://img.shields.io/github/v/release/MattFor/nspire-compute?style=flat-square&color=3775A9&label=nspire-compute)](https://github.com/MattFor/nspire-compute/releases)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--compute-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/nspire-compute)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/nspire-desktop/blob/master/LICENSE)
 
 <details>
@@ -390,6 +392,7 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - One MCP tool, `calculate`, with angle mode, calculation mode, display digits and a time limit on every call
 - Each expression passes as one argument, never through a shell or as Giac code
 - Static Linux binaries for x86_64 and aarch64
+- On the MCP Registry
 
 [![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/nspire-compute)
 
@@ -408,6 +411,7 @@ Uses: Rust, Giac, rmcp, shared-compute.
   DLL that hooks `send`/`recv` and validates the traffic.
 - [moodle-mcp](https://github.com/MattFor/moodle-mcp)
   [![PyPI](https://img.shields.io/pypi/v/moodle-mcp-server?style=flat-square&color=3775A9&label=pypi)](https://pypi.org/project/moodle-mcp-server/)
+  [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-moodle--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/moodle-mcp)
   (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so each change
   can wait for approval. Standard library only.
