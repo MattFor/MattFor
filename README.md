@@ -207,6 +207,36 @@ Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and 
 
 </details>
 
+### Discord Profile Studio
+
+[![PyPI](https://img.shields.io/pypi/v/discord-profile-studio?style=flat-square&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/discord-profile-studio/)
+[![Homebrew](https://img.shields.io/badge/homebrew-MattFor%2Ftap-3775A9?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/MattFor/homebrew-tap)
+[![Release](https://img.shields.io/github/v/release/MattFor/discord-profile-studio?style=flat-square&color=3775A9)](https://github.com/MattFor/discord-profile-studio/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/discord-profile-studio/blob/master/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/MattFor/discord-profile-studio/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/discord-profile-studio/actions/workflows/ci.yml)
+[![source](https://img.shields.io/badge/source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MattFor/discord-profile-studio)
+
+Discord profiles worth a second look. Design, save and switch whole profiles on Windows, macOS and Linux, with Rich
+Presence, widgets, addons and an MCP server. [dps.mattfor.com](https://dps.mattfor.com) has a card to try.
+
+<details>
+<summary><b>Details</b></summary>
+
+<img src="https://raw.githubusercontent.com/MattFor/discord-profile-studio/master/docs/images/showcase.gif" alt="The studio window: the preview follows each letter typed, shows other favourites under the pointer, updates a widget statistic and changes the profile" width="800">
+
+Uses: Python 3.12+, Tkinter, Typer, Pillow, pystray, MCP.
+
+- A live preview that draws each change as Discord does
+- Any number of whole profiles, switched by hand, by the program that runs or by the time of day
+- Several presences at once, within the limits of Discord
+- An open addon system: programs, scripts and browser extensions show cards of their own
+- `dps` in a terminal and `dps mcp` for AI agents do what the window does
+- CustomRP presets open as they are
+- 63 languages, taken from the system at the first start
+- Installers for Windows, macOS and Linux, and portable archives that keep everything in their own folder
+
+</details>
+
 ### Simple Project Tracker
 
 [![PyPI](https://img.shields.io/pypi/v/simple-project-tracker?style=flat-square&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/simple-project-tracker/)
@@ -424,8 +454,6 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - [path-variable-editor](https://github.com/MattFor/path-variable-editor) (Python) - Windows PATH editor that works past
   the 2047-character limit, with backups and a check against other programs' changes before saving.
 - [raytracer](https://github.com/MattFor/raytracer) (C++) - Ray tracer following Ray Tracing in One Weekend.
-- [discord-profile-studio](https://github.com/MattFor/discord-profile-studio) (Python, Tkinter) - Designer for Discord
-  Rich Presence and profile widgets with a live preview. Work in progress.
 - [download-favourite-discord-gifs](https://github.com/MattFor/download-favourite-discord-gifs) (Python) - Downloads
   the GIFs from a Discord favourites export, converts video sources to GIF and detects file types from magic bytes.
 
