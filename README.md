@@ -211,6 +211,7 @@ Uses: C++26, Qt, AT-SPI / UI Automation, PaddleOCR, Tesseract, ONNX Runtime and 
 
 [![PyPI](https://img.shields.io/pypi/v/discord-profile-studio?style=flat-square&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/discord-profile-studio/)
 [![Homebrew](https://img.shields.io/badge/homebrew-MattFor%2Ftap-3775A9?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/MattFor/homebrew-tap)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-discord--profile--studio-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/?q=io.github.MattFor/discord-profile-studio)
 [![Release](https://img.shields.io/github/v/release/MattFor/discord-profile-studio?style=flat-square&color=3775A9)](https://github.com/MattFor/discord-profile-studio/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/discord-profile-studio/blob/master/LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/discord-profile-studio/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/discord-profile-studio/actions/workflows/ci.yml)
@@ -272,7 +273,7 @@ Uses: Python 3.11+.
 ### Shared Compute
 
 [![crates.io](https://img.shields.io/crates/v/shared-compute?style=flat-square&color=dea584&logo=rust&logoColor=white)](https://crates.io/crates/shared-compute)
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-shared--compute-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/shared-compute)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-shared--compute-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/?q=io.github.MattFor/shared-compute)
 [![Release](https://img.shields.io/github/v/release/MattFor/shared-compute?style=flat-square&color=3775A9)](https://github.com/MattFor/shared-compute/releases)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/shared-compute/blob/master/LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/MattFor/shared-compute/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/MattFor/shared-compute/actions/workflows/ci.yml)
@@ -310,10 +311,10 @@ CX II family; hardware tests so far are on a CX II-T CAS.
 
 [![nspire-cli](https://img.shields.io/crates/v/nspire-cli?style=flat-square&color=dea584&logo=rust&logoColor=white&label=nspire-cli)](https://crates.io/crates/nspire-cli)
 [![nspire-mcp](https://img.shields.io/crates/v/nspire-mcp?style=flat-square&color=dea584&logo=rust&logoColor=white&label=nspire-mcp)](https://crates.io/crates/nspire-mcp)
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/nspire-mcp)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/?q=io.github.MattFor/nspire-mcp)
 [![nspire-desktop](https://img.shields.io/github/v/release/MattFor/nspire-desktop?style=flat-square&color=3775A9&label=nspire-desktop)](https://github.com/MattFor/nspire-desktop/releases)
 [![nspire-compute](https://img.shields.io/github/v/release/MattFor/nspire-compute?style=flat-square&color=3775A9&label=nspire-compute)](https://github.com/MattFor/nspire-compute/releases)
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--compute-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/nspire-compute)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-nspire--compute-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/?q=io.github.MattFor/nspire-compute)
 [![License](https://img.shields.io/badge/license-MIT-0e75b6?style=flat-square)](https://github.com/MattFor/nspire-desktop/blob/master/LICENSE)
 
 <details>
@@ -411,7 +412,7 @@ Uses: Rust, Giac, rmcp, shared-compute.
   DLL that hooks `send`/`recv` and validates the traffic.
 - [moodle-mcp](https://github.com/MattFor/moodle-mcp)
   [![PyPI](https://img.shields.io/pypi/v/moodle-mcp-server?style=flat-square&color=3775A9&label=pypi)](https://pypi.org/project/moodle-mcp-server/)
-  [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-moodle--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/moodle-mcp)
+  [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-moodle--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/?q=io.github.MattFor/moodle-mcp)
   (Python) - MCP server that lets AI agents use a Moodle account:
   courses, deadlines, grades, files and homework submissions. Reading and changing are separate tools, so each change
   can wait for approval. Standard library only.
@@ -437,7 +438,7 @@ Uses: Rust, Giac, rmcp, shared-compute.
 - [vita-mcp](https://github.com/MattFor/vita-mcp)
   [![vita.mattfor.com](https://img.shields.io/badge/vita.mattfor.com-0e75b6?style=flat-square)](https://vita.mattfor.com)
   [![crates.io](https://img.shields.io/crates/v/vita-mcp?style=flat-square&color=dea584&label=crates.io)](https://crates.io/crates/vita-mcp)
-  [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-vita--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MattFor/vita-mcp)
+  [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-vita--mcp-0e75b6?style=flat-square)](https://registry.modelcontextprotocol.io/?q=io.github.MattFor/vita-mcp)
   (Rust) - MCP server that lets AI agents use a PlayStation Vita through vita-driver: deploy homebrew, screenshots,
   input, logs, crash dumps and files. Nine of its 14 tools ran with a real console over Wi-Fi on Linux. The other
   five, USB, macOS and Windows ran only with a simulated one.
