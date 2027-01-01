@@ -105,7 +105,7 @@ The source is private for security.
 
 </details>
 <details>
-<summary><b>LogEye</b>: <a href="https://github.com/MattFor/logeye">source</a><br>Frictionless Python runtime logging, tracing and introspection - without a debugger!.</summary>
+<summary><b>LogEye</b>: <a href="https://github.com/MattFor/logeye">source</a><br>Frictionless Python runtime logging, tracing and introspection - without a debugger!</summary>
 
 <a href="https://github.com/MattFor/logeye"><img src="images/showcase/logeye.webp" width="800" alt="A shopping cart script runs line by line beside its LogEye trace"></a>
 
