@@ -12,13 +12,14 @@
 
 </div>
 
-Computer Science student. Preferred languages: C, C++ and Rust. Most used: JavaScript and Python.  
-Open to collaboration and contributions.
+3rd year Computer Science student. Preferred languages: C, C++ and Rust.
+Most used: JavaScript and Python.
+Always Open to collaboration and contributions.
 
 - **Relaxy!**: [dashboard](https://dashboard.relaxy.xyz), [status](https://uptime.relaxy.xyz),
   [source](https://github.com/MattFor/relaxy-public-v2)
-- **Contact**: [mattfor@relaxy.xyz](mailto:mattfor@relaxy.xyz), mattfor on Discord, or
-  [MattFor's Pod](https://discord.gg/T2yNra8A9x), the Discord server
+- **Contact**: [mattfor@relaxy.xyz](mailto:mattfor@relaxy.xyz), mattfor on Discord, or in my server 
+  [MattFor's Pod](https://discord.gg/T2yNra8A9x)
 - **Community**: manager at [Fancy Games](https://store.steampowered.com/publisher/fancy) for
   [Escape The Backrooms](https://store.steampowered.com/app/1943950/Escape_the_Backrooms/) since 2023, and maintainer of
   its [community organisation](https://github.com/EscapeTheBackroomsCommunity)
@@ -104,7 +105,7 @@ The source is private for security.
 
 </details>
 <details>
-<summary><b>LogEye</b>: <a href="https://github.com/MattFor/logeye">source</a><br>Shows what Python code does in real time, with no debugger.</summary>
+<summary><b>LogEye</b>: <a href="https://github.com/MattFor/logeye">source</a><br>Frictionless Python runtime logging, tracing and introspection - without a debugger!.</summary>
 
 <a href="https://github.com/MattFor/logeye"><img src="images/showcase/logeye.webp" width="800" alt="A shopping cart script runs line by line beside its LogEye trace"></a>
 
