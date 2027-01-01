@@ -28,18 +28,15 @@ Open to collaboration and contributions.
 <dl><dd>
 
 <details>
-<summary><b>Relaxy!</b>: <a href="https://relaxy.xyz">relaxy.xyz</a></summary>
-
-A multipurpose Discord bot with its own dashboard, website and uptime services. Every feature is free. A Raspberry Pi hosts all of it.
+<summary><b>Relaxy!</b>: <a href="https://relaxy.xyz">relaxy.xyz</a><br>A multipurpose Discord bot with its own dashboard and website. Every feature is free.</summary>
 
 <a href="https://relaxy.xyz"><img src="images/showcase/relaxy-website.webp" width="800" alt="Four pages of Relaxy!: the home page, how it is built, the list of commands, and the uptime page"></a>
 
 <dl><dd>
 
 <details>
-<summary><b>Discord bot</b></summary>
+<summary><b>Discord bot</b><br>Moderation, music, images and server tools, in 170+ public commands.</summary>
 
-- 170+ public commands: moderation, music, images and server tools
 - Scam detection on posted images, with text recognition and perceptual hashes
 - Role sync, ban appeals and moderation across linked servers
 - Runs as a sharded fleet of processes, with hot reload and rolling restarts
@@ -49,7 +46,7 @@ A multipurpose Discord bot with its own dashboard, website and uptime services. 
 
 </details>
 <details>
-<summary><b>Dashboard</b>: <a href="https://dashboard.relaxy.xyz">dashboard.relaxy.xyz</a></summary>
+<summary><b>Dashboard</b>: <a href="https://dashboard.relaxy.xyz">dashboard.relaxy.xyz</a><br>The settings of the bot in a browser.</summary>
 
 - Login through Discord, with three levels of access from the permissions of the server
 - A profile that each user can customise
@@ -58,7 +55,7 @@ A multipurpose Discord bot with its own dashboard, website and uptime services. 
 
 </details>
 <details>
-<summary><b>Website and uptime page</b>: <a href="https://uptime.relaxy.xyz">uptime.relaxy.xyz</a></summary>
+<summary><b>Website and uptime page</b>: <a href="https://uptime.relaxy.xyz">uptime.relaxy.xyz</a><br>The home of the bot, its changelogs, and the public state of every service.</summary>
 
 - Changelog, devlog, technical write-up, and pages for the CDN and the Matrix server
 - Written from scratch in HTML, CSS and JavaScript, with no framework
@@ -67,8 +64,9 @@ A multipurpose Discord bot with its own dashboard, website and uptime services. 
 
 </details>
 <details>
-<summary><b>Uptime services</b></summary>
+<summary><b>Uptime services</b><br>Probes, failover and repairs that keep everything online.</summary>
 
+- A Raspberry Pi hosts the bot, the dashboard and the website
 - Probes every service every ten seconds and publishes the result
 - Failover: if the Raspberry Pi stops, a PC or a laptop takes over the bot within about 30 seconds
 - A network monitor that names the cause of an outage
@@ -85,9 +83,7 @@ The source is private for security.
 
 </details>
 <details>
-<summary><b>Emoji Mixer</b>: <a href="https://github.com/MattFor/emoji-mixer">source</a></summary>
-
-Turns two emojis into the URL of their Google Emoji Kitchen picture.
+<summary><b>Emoji Mixer</b>: <a href="https://github.com/MattFor/emoji-mixer">source</a><br>Turns two emojis into the URL of their Google Emoji Kitchen picture.</summary>
 
 <a href="https://github.com/MattFor/emoji-mixer"><img src="images/showcase/emoji-mixer.webp" width="800" alt="Two emojis fly at each other and become one picture, each time with the call in another language"></a>
 
@@ -107,9 +103,7 @@ Turns two emojis into the URL of their Google Emoji Kitchen picture.
 
 </details>
 <details>
-<summary><b>LogEye</b>: <a href="https://github.com/MattFor/logeye">source</a></summary>
-
-Shows what Python code does in real time, with no debugger.
+<summary><b>LogEye</b>: <a href="https://github.com/MattFor/logeye">source</a><br>Shows what Python code does in real time, with no debugger.</summary>
 
 <a href="https://github.com/MattFor/logeye"><img src="images/showcase/logeye.webp" width="800" alt="A shopping cart script runs line by line beside its LogEye trace"></a>
 
@@ -123,9 +117,7 @@ Shows what Python code does in real time, with no debugger.
 
 </details>
 <details>
-<summary><b>Simple Project Tracker</b>: <a href="https://tracker.mattfor.com">tracker.mattfor.com</a></summary>
-
-One list of every project in a folder, the newest work first, with statuses, notes and todos.
+<summary><b>Simple Project Tracker</b>: <a href="https://tracker.mattfor.com">tracker.mattfor.com</a><br>One list of every project in a folder, the newest work first, with statuses, notes and todos.</summary>
 
 <a href="https://tracker.mattfor.com"><img src="images/showcase/simple-project-tracker.webp" width="800" alt="The browser in the terminal: a status changes, a todo is linked to a project, and a search filters the list"></a>
 
@@ -143,9 +135,7 @@ One list of every project in a folder, the newest work first, with statuses, not
 
 </details>
 <details>
-<summary><b>Moodle MCP</b>: <a href="https://moodle.mattfor.com">moodle.mattfor.com</a></summary>
-
-Lets AI agents use a Moodle account: courses, deadlines, grades, files and homework.
+<summary><b>Moodle MCP</b>: <a href="https://moodle.mattfor.com">moodle.mattfor.com</a><br>Lets AI agents use a Moodle account: courses, deadlines, grades, files and homework.</summary>
 
 <a href="https://moodle.mattfor.com"><img src="images/showcase/moodle-mcp.webp" width="800" alt="Four terminals on a made-up site: the sign-in, two deadlines, two grades with feedback, and a question before a report is handed in"></a>
 
@@ -160,9 +150,7 @@ Lets AI agents use a Moodle account: courses, deadlines, grades, files and homew
 
 </details>
 <details>
-<summary><b>Shared Compute</b>: <a href="https://sharedcompute.mattfor.com">sharedcompute.mattfor.com</a></summary>
-
-Joins computers into one mesh, where AI agents share jobs, messages and files.
+<summary><b>Shared Compute</b>: <a href="https://sharedcompute.mattfor.com">sharedcompute.mattfor.com</a><br>Joins computers into one mesh, where AI agents share jobs, messages and files.</summary>
 
 <a href="https://sharedcompute.mattfor.com"><img src="images/showcase/shared-compute.webp" width="800" alt="Four terminals: the agent sessions on three machines, a test run on the free one, a message between agents, and a stored file"></a>
 
@@ -179,9 +167,7 @@ Joins computers into one mesh, where AI agents share jobs, messages and files.
 
 </details>
 <details>
-<summary><b>Discord Profile Studio</b>: <a href="https://dps.mattfor.com">dps.mattfor.com</a></summary>
-
-Designs, saves and switches whole Discord profiles, with Rich Presence, widgets and addons.
+<summary><b>Discord Profile Studio</b>: <a href="https://dps.mattfor.com">dps.mattfor.com</a><br>Designs, saves and switches whole Discord profiles, with Rich Presence, widgets and addons.</summary>
 
 <a href="https://dps.mattfor.com"><img src="images/showcase/discord-profile-studio.webp" width="800" alt="The studio window: the preview follows each change to the activity card, the widget and the profile"></a>
 
@@ -199,9 +185,7 @@ Designs, saves and switches whole Discord profiles, with Rich Presence, widgets 
 
 </details>
 <details>
-<summary><b>Lexiglance</b>: <a href="https://lexiglance.mattfor.com">lexiglance.mattfor.com</a></summary>
-
-Shows what the word under the pointer means, in any program, game or video.
+<summary><b>Lexiglance</b>: <a href="https://lexiglance.mattfor.com">lexiglance.mattfor.com</a><br>Shows what the word under the pointer means, in any program, game or video.</summary>
 
 <a href="https://lexiglance.mattfor.com"><img src="images/showcase/lexiglance.webp" width="800" alt="Popups with readings and definitions over a Japanese text, a Russian PDF, a Korean note and a picture"></a>
 
@@ -218,9 +202,7 @@ Shows what the word under the pointer means, in any program, game or video.
 
 </details>
 <details>
-<summary><b>Agent Parity</b>: <a href="https://github.com/MattFor/agent-parity">source</a></summary>
-
-Keeps six coding-agent CLIs in step on one or more machines.
+<summary><b>Agent Parity</b>: <a href="https://github.com/MattFor/agent-parity">source</a><br>Keeps six coding-agent CLIs in step on one or more machines.</summary>
 
 <a href="https://github.com/MattFor/agent-parity"><img src="images/showcase/agent-parity.webp" width="800" alt="Four terminals: two old versions found on three machines, one update for all, an MCP server added to six agents, and two of the configs"></a>
 
@@ -233,16 +215,12 @@ Keeps six coding-agent CLIs in step on one or more machines.
 
 </details>
 <details>
-<summary><b>Nspire Ecosystem</b>: <a href="https://nspire.mattfor.com">nspire.mattfor.com</a></summary>
-
-Free mathematics software and tools for TI-Nspire calculators, in four parts.
+<summary><b>Nspire Ecosystem</b>: <a href="https://nspire.mattfor.com">nspire.mattfor.com</a><br>Free mathematics software and tools for TI-Nspire calculators, in four parts.</summary>
 
 <dl><dd>
 
 <details>
-<summary><b>Nspire Desktop</b>: <a href="https://github.com/MattFor/nspire-desktop">source</a></summary>
-
-Desktop software modelled on TI-Nspire Student Software, for Linux.
+<summary><b>Nspire Desktop</b>: <a href="https://github.com/MattFor/nspire-desktop">source</a><br>Desktop software modelled on TI-Nspire Student Software, for Linux.</summary>
 
 <a href="https://nspire.mattfor.com"><img src="images/showcase/nspire-desktop.webp" width="800" alt="A Calculator page with fractions, a solved equation, an integral, matrices and a limit, next to the Math Templates"></a>
 
@@ -253,9 +231,7 @@ Desktop software modelled on TI-Nspire Student Software, for Linux.
 
 </details>
 <details>
-<summary><b>Nspire Driver</b>: <a href="https://github.com/MattFor/nspire-driver">source</a></summary>
-
-Plug-and-play Linux support for the calculators.
+<summary><b>Nspire Driver</b>: <a href="https://github.com/MattFor/nspire-driver">source</a><br>Plug-and-play Linux support for the calculators.</summary>
 
 <a href="https://nspire.mattfor.com/nspire-driver/"><img src="images/showcase/nspire-driver.webp" width="800" alt="Two terminals: files sent to a calculator, a folder tree, device details and a backup"></a>
 
@@ -268,9 +244,7 @@ Plug-and-play Linux support for the calculators.
 
 </details>
 <details>
-<summary><b>Nspire MCP</b>: <a href="https://github.com/MattFor/nspire-mcp">source</a></summary>
-
-Lets AI agents use a real calculator.
+<summary><b>Nspire MCP</b>: <a href="https://github.com/MattFor/nspire-mcp">source</a><br>Lets AI agents use a real calculator.</summary>
 
 <a href="https://nspire.mattfor.com/nspire-mcp/"><img src="images/showcase/nspire-mcp.webp" width="480" alt="A Python program in the editor of the calculator"></a>
 
@@ -284,9 +258,7 @@ Lets AI agents use a real calculator.
 
 </details>
 <details>
-<summary><b>Nspire Compute</b>: <a href="https://github.com/MattFor/nspire-compute">source</a></summary>
-
-TI-Nspire CX CAS answers for AI agents and scripts.
+<summary><b>Nspire Compute</b>: <a href="https://github.com/MattFor/nspire-compute">source</a><br>TI-Nspire CX CAS answers for AI agents and scripts.</summary>
 
 <a href="https://nspire.mattfor.com/nspire-compute/"><img src="images/showcase/nspire-compute.webp" width="800" alt="Four terminals: algebra and equations, calculus, matrices and finance, and JSON for scripts"></a>
 
@@ -302,16 +274,12 @@ TI-Nspire CX CAS answers for AI agents and scripts.
 
 </details>
 <details>
-<summary><b>Graviteam Tactics mods</b>: <a href="https://tactics.mattfor.com/">tactics.mattfor.com</a></summary>
-
-Six mods for Graviteam Tactics and Steel Armor: Blaze of War, written in C and C++.
+<summary><b>Graviteam Tactics mods</b>: <a href="https://tactics.mattfor.com/">tactics.mattfor.com</a><br>Six mods for Graviteam Tactics and Steel Armor: Blaze of War, written in C and C++.</summary>
 
 <dl><dd>
 
 <details>
-<summary><b>Modkit</b>: <a href="https://tactics.mattfor.com/modkit">tactics.mattfor.com/modkit</a></summary>
-
-The mod loader, the mod API, an in-game console and tools for the data of the game.
+<summary><b>Modkit</b>: <a href="https://tactics.mattfor.com/modkit">tactics.mattfor.com/modkit</a><br>The mod loader, the mod API, an in-game console and tools for the data of the game.</summary>
 
 <a href="https://tactics.mattfor.com/modkit"><img src="images/showcase/graviteam-tactics-modkit.webp" width="800" alt="A mod in C++, the mods in one battle, the log of the loader, and a table of the game"></a>
 
@@ -319,9 +287,7 @@ The mod loader, the mod API, an in-game console and tools for the data of the ga
 
 </details>
 <details>
-<summary><b>Multiplayer</b>: <a href="https://tactics.mattfor.com/multiplayer">tactics.mattfor.com/multiplayer</a></summary>
-
-2 to 8 players fight one battle over the internet, with a server list in the main menu.
+<summary><b>Multiplayer</b>: <a href="https://tactics.mattfor.com/multiplayer">tactics.mattfor.com/multiplayer</a><br>2 to 8 players fight one battle over the internet, with a server list in the main menu.</summary>
 
 <a href="https://tactics.mattfor.com/multiplayer"><img src="images/showcase/graviteam-tactics-multiplayer.webp" width="800" alt="The list of servers, the lobby, the deployment, and both players in the same battle"></a>
 
@@ -329,9 +295,7 @@ The mod loader, the mod API, an in-game console and tools for the data of the ga
 
 </details>
 <details>
-<summary><b>Direct Control</b>: <a href="https://tactics.mattfor.com/direct-control">tactics.mattfor.com/direct-control</a></summary>
-
-Direct control of any vehicle, gun or soldier, with real sights and first person for soldiers.
+<summary><b>Direct Control</b>: <a href="https://tactics.mattfor.com/direct-control">tactics.mattfor.com/direct-control</a><br>Direct control of any vehicle, gun or soldier, with real sights and first person for soldiers.</summary>
 
 <a href="https://tactics.mattfor.com/direct-control"><img src="images/showcase/graviteam-tactics-direct-control.webp" width="800" alt="A tank in the field, two sights, and a soldier in first person"></a>
 
@@ -339,9 +303,7 @@ Direct control of any vehicle, gun or soldier, with real sights and first person
 
 </details>
 <details>
-<summary><b>Minimap</b>: <a href="https://tactics.mattfor.com/minimap">tactics.mattfor.com/minimap</a></summary>
-
-A small map in the corner of the screen: the ground, the units and the enemies that they see.
+<summary><b>Minimap</b>: <a href="https://tactics.mattfor.com/minimap">tactics.mattfor.com/minimap</a><br>A small map in the corner of the screen: the ground, the units and the enemies that they see.</summary>
 
 <a href="https://tactics.mattfor.com/minimap"><img src="images/showcase/graviteam-tactics-minimap.webp" width="800" alt="The map in three battles, and its options"></a>
 
@@ -349,9 +311,7 @@ A small map in the corner of the screen: the ground, the units and the enemies t
 
 </details>
 <details>
-<summary><b>Cheat Menu</b>: <a href="https://tactics.mattfor.com/cheat-menu">tactics.mattfor.com/cheat-menu</a></summary>
-
-Endless ammunition, no damage, instant loading and repairs, for one unit or a whole side.
+<summary><b>Cheat Menu</b>: <a href="https://tactics.mattfor.com/cheat-menu">tactics.mattfor.com/cheat-menu</a><br>Endless ammunition, no damage, instant loading and repairs, for one unit or a whole side.</summary>
 
 <a href="https://tactics.mattfor.com/cheat-menu"><img src="images/showcase/graviteam-tactics-cheat-menu.webp" width="800" alt="The menu in a battle, and its effect on a tank"></a>
 
@@ -359,9 +319,7 @@ Endless ammunition, no damage, instant loading and repairs, for one unit or a wh
 
 </details>
 <details>
-<summary><b>Performance</b>: <a href="https://tactics.mattfor.com/performance">tactics.mattfor.com/performance</a></summary>
-
-A higher frame rate with the same picture quality.
+<summary><b>Performance</b>: <a href="https://tactics.mattfor.com/performance">tactics.mattfor.com/performance</a><br>A higher frame rate with the same picture quality.</summary>
 
 <a href="https://tactics.mattfor.com/performance"><img src="images/showcase/graviteam-tactics-performance.webp" width="800" alt="The same battle at 30.0 and at 36.1 frames per second, and the options"></a>
 
@@ -373,16 +331,12 @@ A higher frame rate with the same picture quality.
 
 </details>
 <details>
-<summary><b>PS Vita App and Drivers</b>: <a href="https://vita.mattfor.com">vita.mattfor.com</a></summary>
-
-Programs for a modded PlayStation Vita, in four parts.
+<summary><b>PS Vita App and Drivers</b>: <a href="https://vita.mattfor.com">vita.mattfor.com</a><br>Programs for a modded PlayStation Vita, in four parts.</summary>
 
 <dl><dd>
 
 <details>
-<summary><b>Vita Desktop</b>: <a href="https://github.com/MattFor/vita-desktop">source</a></summary>
-
-The console in a window: screen, sound, controls and files.
+<summary><b>Vita Desktop</b>: <a href="https://github.com/MattFor/vita-desktop">source</a><br>The console in a window: screen, sound, controls and files.</summary>
 
 <a href="https://vita.mattfor.com"><img src="images/showcase/vita-desktop.webp" width="520" alt="Chocolate Doom starts on a real PS Vita, and the first level is played with the computer keyboard"></a>
 
@@ -394,9 +348,7 @@ The console in a window: screen, sound, controls and files.
 
 </details>
 <details>
-<summary><b>Vita Driver</b>: <a href="https://github.com/MattFor/vita-driver">source</a></summary>
-
-The console as a drive in the file manager, with a command line, over USB or Wi-Fi.
+<summary><b>Vita Driver</b>: <a href="https://github.com/MattFor/vita-driver">source</a><br>The console as a drive in the file manager, with a command line, over USB or Wi-Fi.</summary>
 
 <a href="https://vita.mattfor.com"><img src="images/showcase/vita-driver.webp" width="520" alt="A command starts Baba Is You on the console, and key presses play the level"></a>
 
@@ -406,9 +358,7 @@ The console as a drive in the file manager, with a command line, over USB or Wi-
 
 </details>
 <details>
-<summary><b>Vita MCP</b>: <a href="https://github.com/MattFor/vita-mcp">source</a></summary>
-
-Lets AI agents use the console: start programs, press buttons, take screenshots and read crash logs.
+<summary><b>Vita MCP</b>: <a href="https://github.com/MattFor/vita-mcp">source</a><br>Lets AI agents use the console: start programs, press buttons, take screenshots and read crash logs.</summary>
 
 <a href="https://vita.mattfor.com"><img src="images/showcase/vita-mcp.webp" width="520" alt="An agent solves the first level of Baba Is You on the console"></a>
 
@@ -419,9 +369,7 @@ Lets AI agents use the console: start programs, press buttons, take screenshots 
 
 </details>
 <details>
-<summary><b>Vita Setup</b>: <a href="https://github.com/MattFor/vita-setup">source</a></summary>
-
-An app on the console that installs the plugins that the other programs need.
+<summary><b>Vita Setup</b>: <a href="https://github.com/MattFor/vita-setup">source</a><br>An app on the console that installs the plugins that the other programs need.</summary>
 
 <a href="https://vita.mattfor.com"><img src="images/showcase/vita-setup.webp" width="520" alt="The app shows each change before it makes it"></a>
 
@@ -435,9 +383,7 @@ An app on the console that installs the plugins that the other programs need.
 
 </details>
 <details>
-<summary><b>Android game ports</b>: <a href="https://ports.mattfor.com/">ports.mattfor.com</a></summary>
-
-Old mobile games made playable again on current Android phones and on Linux. Most tools need the player's own copy of the game.
+<summary><b>Android game ports</b>: <a href="https://ports.mattfor.com/">ports.mattfor.com</a><br>Old mobile games made playable again on current Android phones and on Linux.</summary>
 
 <a href="https://ports.mattfor.com/"><img src="images/showcase/mobile-game-revival.webp" width="800" alt="Samurai vs Zombies Defense, Contract Killer, Card Wars and Clumsy Ninja"></a>
 
@@ -450,14 +396,13 @@ Old mobile games made playable again on current Android phones and on Linux. Mos
 - [samurai-vs-zombies](https://github.com/MattFor/samurai-vs-zombies): a launcher and save sync for both games
 - [card-wars](https://github.com/MattFor/card-wars), [contract-killer](https://github.com/MattFor/contract-killer), [grabatron](https://github.com/MattFor/grabatron), [tiny-troopers](https://github.com/MattFor/tiny-troopers): launchers and installers for community ports
 - [juggernaut-revenge-of-sovering](https://github.com/MattFor/juggernaut-revenge-of-sovering), [frontline-commando-d-day](https://github.com/MattFor/frontline-commando-d-day): fixes for current phones
+- Most tools need the player's own copy of the game
 
 [Index of all games](https://github.com/MattFor/mobile-game-revival)
 
 </details>
 <details>
-<summary><b>Classic VGUI</b>: <a href="https://vgui.mattfor.com">vgui.mattfor.com</a></summary>
-
-The green look of old Steam on the Steam client of today, as a Millennium theme.
+<summary><b>Classic VGUI</b>: <a href="https://vgui.mattfor.com">vgui.mattfor.com</a><br>The green look of old Steam on the Steam client of today, as a Millennium theme.</summary>
 
 <a href="https://vgui.mattfor.com"><img src="images/showcase/steam-classic-vgui.webp" width="800" alt="The library, a game page, a store page and the settings window"></a>
 
@@ -470,9 +415,7 @@ The green look of old Steam on the Steam client of today, as a Millennium theme.
 
 </details>
 <details>
-<summary><b>Von Neumann Machine Simulator</b>: <a href="https://vnm.mattfor.com">vnm.mattfor.com</a></summary>
-
-A simulator of simple computers, for computer science classes.
+<summary><b>Von Neumann Machine Simulator</b>: <a href="https://vnm.mattfor.com">vnm.mattfor.com</a><br>A simulator of simple computers, for computer science classes.</summary>
 
 <a href="https://vnm.mattfor.com"><img src="images/showcase/von-neumann-machine-simulator.webp" width="800" alt="A Little Man Computer program stopped on a breakpoint, with its trace beside it"></a>
 
@@ -485,7 +428,7 @@ A simulator of simple computers, for computer science classes.
 
 </details>
 <details>
-<summary><b>More tools and libraries</b></summary>
+<summary><b>More tools and libraries</b><br>GIFs, local AI, test VMs, an anticheat, and utilities for the terminal and the desktop.</summary>
 
 - [gif-studio](https://github.com/MattFor/gif-studio) (Python, Tkinter, ffmpeg): makes seamless looping GIFs, Discord and Steam artwork and animated WebP from videos, and fits each file to the size limit of the platform.
 - [agent-top](https://github.com/MattFor/agent-top) (Python, X11): lists the live coding-agent sessions on one or more machines, with their subagents, tokens and plan limits.
@@ -504,7 +447,7 @@ A simulator of simple computers, for computer science classes.
 
 </details>
 <details>
-<summary><b>Contributions to other projects</b></summary>
+<summary><b>Contributions to other projects</b><br>Pull requests and bug reports, with their current state.</summary>
 
 Pull requests:
 
@@ -530,7 +473,7 @@ Bug reports:
 
 </details>
 <details>
-<summary><b>Forks</b></summary>
+<summary><b>Forks</b><br>Changed versions of Flameshot, Sidebery, Xfce Notes and libstrangle.</summary>
 
 - [flameshot](https://github.com/MattFor/flameshot) (C++): one screenshot selection across all monitors on X11 again.
 - [sidebery](https://github.com/MattFor/sidebery) (TypeScript): a tab tree that other extensions can fold, and pinned tabs that can be tree parents.
@@ -539,7 +482,7 @@ Bug reports:
 
 </details>
 <details>
-<summary><b>Personal setup</b></summary>
+<summary><b>Personal setup</b><br>Configs and tools for Void Linux, coding agents, browsers and a desk panel.</summary>
 
 - [.bashrc](https://github.com/MattFor/.bashrc) (Shell): a documented .bashrc for Void Linux, with system, media and programming commands.
 - [agent-tools](https://github.com/MattFor/agent-tools) (Python): shell tools for coding agents: edits, waits, session search, remote commands, and tests of windows and web pages.
@@ -552,7 +495,7 @@ Bug reports:
 
 </details>
 <details>
-<summary><b>University and older projects</b></summary>
+<summary><b>University and older projects</b><br>Coursework of a Computer Science degree, and the first projects.</summary>
 
 University:
 
@@ -573,7 +516,7 @@ Older projects:
 
 </details>
 <details>
-<summary><b>Escape The Backrooms community</b>: <a href="https://github.com/EscapeTheBackroomsCommunity">organisation</a></summary>
+<summary><b>Escape The Backrooms community</b>: <a href="https://github.com/EscapeTheBackroomsCommunity">organisation</a><br>The speedrun autosplitter, the wiki, a fork of UE4SS and the leaderboard bot.</summary>
 
 - [autosplitter](https://github.com/EscapeTheBackroomsCommunity/autosplitter) (ASL): the LiveSplit autosplitter of the game. It starts, splits and pauses the timer, and removes loads.
 - [community-wiki](https://github.com/EscapeTheBackroomsCommunity/community-wiki): confirmed features, templates for suggestions, and a guide for Linux.
