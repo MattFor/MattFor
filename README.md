@@ -12,8 +12,8 @@
 
 </div>
 
-3rd year Computer Science student. Preferred languages: C, C++ and Rust.
-Most used: JavaScript and Python.
+3rd year Computer Science student. Preferred languages: C, C++ and Rust.  
+Most used: JavaScript and Python.  
 Always Open to collaboration and contributions.
 
 - **Relaxy!**: [dashboard](https://dashboard.relaxy.xyz), [status](https://uptime.relaxy.xyz),
