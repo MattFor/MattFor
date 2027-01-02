@@ -397,6 +397,7 @@ The source is private for security.
 - [samurai-vs-zombies](https://github.com/MattFor/samurai-vs-zombies): a launcher and save sync for both games
 - [card-wars](https://github.com/MattFor/card-wars), [contract-killer](https://github.com/MattFor/contract-killer), [grabatron](https://github.com/MattFor/grabatron), [tiny-troopers](https://github.com/MattFor/tiny-troopers): launchers and installers for community ports
 - [juggernaut-revenge-of-sovering](https://github.com/MattFor/juggernaut-revenge-of-sovering), [frontline-commando-d-day](https://github.com/MattFor/frontline-commando-d-day): fixes for current phones
+- [terminal-hacking-minigame](https://github.com/MattFor/terminal-hacking-minigame): an own word puzzle, inspired by the terminals in the Fallout games
 - Most tools need the player's own copy of the game
 
 [Index of all games](https://github.com/MattFor/mobile-game-revival)
